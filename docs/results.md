@@ -551,3 +551,39 @@ Verifier rejection reasons (count of hypotheses): entailment 19, quote_matches 5
 
 Known error signature visible in the shown lines, by outcome: correct no: 4; correct yes: 7; verifier_rejected no: 2; wrong_cause no: 6; wrong_cause yes: 9
 <!-- END failure_rootcause_test_final_local_local_v2 -->
+
+<!-- BEGIN compare_providers_dev -->
+## Gemini vs qwen3:4b, paired (dev)
+
+Command: `python scripts/compare_providers.py --split dev`  
+Generated: 2026-12-08
+
+Split **dev**, 16 failed jobs, same jobs for both models (multi-agent pipeline, prompt v2). Difference = Gemini (`hosted`) minus qwen3:4b (`local`), in percentage points, with a 95% paired bootstrap CI over jobs (1000 resamples, seed 42). A CI that includes 0 means the difference is not shown on this sample. Post-hoc analysis of the stored outputs (no new LLM calls).
+
+| Metric | Gemini | qwen3:4b | Difference (pp) |
+|---|---|---|---|
+| Top-1 correct | 50.0% | 43.8% | +6.2 [-12.5, +25.0] |
+| Top-3 correct | 50.0% | 62.5% | -12.5 [-37.5, +12.5] |
+| Abstained | 12.5% | 0.0% | +12.5 [+0.0, +31.2] |
+| Top-1 wrong cause | 37.5% | 56.2% | -18.8 [-37.5, +0.0] |
+
+Top-1, job by job: both correct 6, only Gemini correct 2, only qwen3:4b correct 1, neither 7.
+<!-- END compare_providers_dev -->
+
+<!-- BEGIN compare_providers_test_final -->
+## Gemini vs qwen3:4b, paired (test, final)
+
+Command: `python scripts/compare_providers.py --split test --final`  
+Generated: 2026-12-08
+
+Split **test**, 28 failed jobs, same jobs for both models (multi-agent pipeline, prompt v2). Difference = Gemini (`hosted`) minus qwen3:4b (`local`), in percentage points, with a 95% paired bootstrap CI over jobs (1000 resamples, seed 42). A CI that includes 0 means the difference is not shown on this sample. Post-hoc analysis of the stored outputs (no new LLM calls).
+
+| Metric | Gemini | qwen3:4b | Difference (pp) |
+|---|---|---|---|
+| Top-1 correct | 53.6% | 39.3% | +14.3 [+0.0, +32.1] |
+| Top-3 correct | 53.6% | 64.3% | -10.7 [-25.0, +3.6] |
+| Abstained | 25.0% | 7.1% | +17.9 [+3.6, +32.1] |
+| Top-1 wrong cause | 21.4% | 53.6% | -32.1 [-50.0, -14.2] |
+
+Top-1, job by job: both correct 10, only Gemini correct 5, only qwen3:4b correct 1, neither 12.
+<!-- END compare_providers_test_final -->
