@@ -13,3 +13,6 @@ models/
 __pycache__/
 *.pyc
 .pytest_cache/
+
+# personal notes (resume bullets etc.)
+notes/

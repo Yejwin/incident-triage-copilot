@@ -41,7 +41,7 @@ SAMPLES = [
      "Gemini is correct"),
 ]
 NOTE = ("Four held-out test jobs, chosen by hand to show different outcomes, including a failure. They are not "
-        "representative of overall accuracy: see the Evaluation tab for the scores on all 28 failed test jobs.")
+        "representative of overall results: see the Evaluation tab for the scores on all 28 failed test jobs.")
 
 
 def main() -> None:
@@ -79,7 +79,7 @@ def main() -> None:
                   f"rejected={sc['n_rejected']}")
     for sid, label, desc in SAMPLES:
         out_samples.append({"session_id": sid, "label": label, "description": desc,
-                            "providers": ["local", "hosted"]})
+                            "providers": ["hosted", "local"]})
     (DEMO / "samples.json").write_text(json.dumps({"note": NOTE, "samples": out_samples}, indent=1),
                                        encoding="utf-8")
 

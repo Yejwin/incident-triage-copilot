@@ -481,7 +481,7 @@
  "steps": [
   {
    "node": "parse",
-   "seconds": 0.01,
+   "seconds": 0.008,
    "llm_calls": 0,
    "cached_calls": 0,
    "input_tokens": 0,
@@ -490,7 +490,7 @@
   },
   {
    "node": "retrieve",
-   "seconds": 4.373,
+   "seconds": 4.261,
    "llm_calls": 0,
    "cached_calls": 0,
    "input_tokens": 0,
@@ -499,7 +499,7 @@
   },
   {
    "node": "hypothesize",
-   "seconds": 0.031,
+   "seconds": 0.003,
    "llm_calls": 1,
    "cached_calls": 1,
    "input_tokens": 5640,
@@ -508,7 +508,7 @@
   },
   {
    "node": "verify",
-   "seconds": 0.082,
+   "seconds": 0.005,
    "llm_calls": 2,
    "cached_calls": 2,
    "input_tokens": 5827,
@@ -638,7 +638,7 @@
   "steps": [
    {
     "node": "parse+retrieve",
-    "seconds": 4.551,
+    "seconds": 4.13,
     "llm_calls": 0,
     "cached_calls": 0,
     "input_tokens": 0,
@@ -647,7 +647,7 @@
    },
    {
     "node": "single_llm",
-    "seconds": 0.003,
+    "seconds": 0.002,
     "llm_calls": 1,
     "cached_calls": 1,
     "input_tokens": 5640,

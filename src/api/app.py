@@ -20,7 +20,7 @@ app = FastAPI(title="Incident-Triage Copilot", version="0.6.0",
 
 class TriageRequest(BaseModel):
     session_id: str
-    provider: Literal["local", "hosted"] = "local"
+    provider: Literal["local", "hosted"] = "hosted"
     mode: Literal["replay", "live"] = "replay"
 
 

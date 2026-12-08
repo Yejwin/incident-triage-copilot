@@ -9,3 +9,4 @@ def test_ui_replay_run_is_labelled_replayed():
     assert not at.exception
     assert any("REPLAYED RUN" in w.value for w in at.warning)
     assert not any("LIVE RUN" in s.value for s in at.success)
+    assert at.radio[0].value == "hosted"  # Gemini is the default model

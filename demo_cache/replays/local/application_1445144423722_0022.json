@@ -488,7 +488,7 @@
  "steps": [
   {
    "node": "parse",
-   "seconds": 2.543,
+   "seconds": 2.198,
    "llm_calls": 0,
    "cached_calls": 0,
    "input_tokens": 0,
@@ -497,7 +497,7 @@
   },
   {
    "node": "retrieve",
-   "seconds": 49.209,
+   "seconds": 29.901,
    "llm_calls": 0,
    "cached_calls": 0,
    "input_tokens": 0,
@@ -506,7 +506,7 @@
   },
   {
    "node": "hypothesize",
-   "seconds": 0.034,
+   "seconds": 0.003,
    "llm_calls": 1,
    "cached_calls": 1,
    "input_tokens": 5223,
@@ -515,7 +515,7 @@
   },
   {
    "node": "verify",
-   "seconds": 0.066,
+   "seconds": 0.006,
    "llm_calls": 2,
    "cached_calls": 2,
    "input_tokens": 2382,
@@ -653,7 +653,7 @@
   "steps": [
    {
     "node": "parse+retrieve",
-    "seconds": 4.721,
+    "seconds": 4.465,
     "llm_calls": 0,
     "cached_calls": 0,
     "input_tokens": 0,

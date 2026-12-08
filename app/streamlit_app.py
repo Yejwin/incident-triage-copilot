@@ -18,10 +18,13 @@ sys.path.insert(0, str(ROOT))
 
 from src import service  # noqa: E402
 
-MODELS = {"local": "qwen3:4b (local, Ollama)", "hosted": "gemini-3.5-flash-lite (Gemini API free tier)"}
+# Gemini first = default: on test it named a wrong cause far less often than qwen3:4b (docs/results.md,
+# compare_providers_test_final); qwen3:4b stays available as the fully local option.
+MODELS = {"hosted": "gemini-3.5-flash-lite (Gemini API free tier)", "local": "qwen3:4b (local, Ollama)"}
 CAT = {"machine_down": "Machine down", "network_disconnection": "Network disconnection", "disk_full": "Disk full",
        "other": "Other"}
-FINAL_KEYS = ["rootcause_test_hosted_v2_final", "rootcause_test_local_v2_final", "verifier_test_final",
+FINAL_KEYS = ["rootcause_test_hosted_v2_final", "rootcause_test_local_v2_final", "compare_providers_test_final",
+              "verifier_test_final",
               "failure_rootcause_test_final_local_local_v2", "failure_rootcause_test_final_hosted_hosted_v2",
               "retrieval_test_final", "detection_hdfs_v1_test_final", "detection_hadoop_test_final"]
 
@@ -210,7 +213,7 @@ def show_run(run: dict, animate: bool) -> None:
                 h = item["hypothesis"]
                 st.markdown(f"- #{h['rank']} **{CAT[h['cause_category']]}** ({h['confidence']}): {h['claim']}")
             st.caption("The baseline shares the hypothesis call with the multi-agent run, so the only difference "
-                       "is the verifier. On the test set the verifier did not change top-1 accuracy (Evaluation tab).")
+                       "is the verifier. On the test set the verifier did not change the top-1 match with the Loghub label (Evaluation tab).")
     for n in run.get("notices", []):
         st.caption(n)
 
@@ -273,8 +276,10 @@ cited evidence does not support (layer 2, an LLM judge).
 **Limitations, stated plainly.**
 - Small data: 28 failed jobs in the test set, 16 in dev; confidence intervals are wide.
 - The reference cause is the Loghub label (the injected fault), from a fixed list of 3 causes given to the model.
-- On the test set the verifier did not improve top-1 accuracy over the single-agent baseline, and with the local
+- On the test set the verifier did not improve the top-1 match with the Loghub label over the single-agent baseline, and with the local
   model it removed some correct lower-ranked hypotheses (see Evaluation).
+- Gemini (the default here) named a wrong cause far less often than qwen3:4b on test, mostly by abstaining more;
+  its higher top-1 match rate is not shown to be real on 28 jobs (paired CI reaches 0).
 - The most common error is reading a machine-down job as a network fault (11 of 18 machine-down test jobs with
   the local model, 4 of 18 with Gemini). A likely reason: when a node goes down, the surviving nodes log connection
   errors to it, which look like a network fault.
