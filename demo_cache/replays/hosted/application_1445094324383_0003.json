@@ -1,0 +1,384 @@
+{
+ "mode": "replayed",
+ "provider": "hosted",
+ "agent_model": "gemini/gemini-3.5-flash-lite",
+ "judge_model": "gemini/gemini-3.5-flash-lite",
+ "prompt_version": "v2",
+ "label": "Machine down",
+ "split": "test",
+ "score": {
+  "top1": 1,
+  "top3": 1,
+  "abstain": 0,
+  "wrong_confident": 0,
+  "n_accepted": 1,
+  "n_rejected": 0
+ },
+ "source": "final test evaluation (docs/results.md, rootcause_test_hosted_v2_final), rebuilt from the on-disk LLM cache with offline clients",
+ "built": "2026-12-08",
+ "session_id": "application_1445094324383_0003",
+ "incident": {
+  "session_id": "application_1445094324383_0003",
+  "n_lines": 3141,
+  "clusters": [
+   {
+    "rank": 1,
+    "template_id": "HUba50b7f2c9",
+    "template": "IPC Server handler 29 on 58622, call statusUpdate(attempt_1445094324383_0003_m_000000_0, org.apache.hadoop.mapred.MapTaskStatus@cdcdbf7), rpc version=2, client version=19, methodsFingerPrint=937413979 from 10.86.169.121:52490 Call#68 Retry#0: output error",
+    "count": 1,
+    "score": 4.4794,
+    "lines": [
+     {
+      "line_id": "hadoop/application_1445094324383_0003/container_1445094324383_0003_01_000001#L1302",
+      "text": "2015-10-17 23:12:21,506 WARN [IPC Server handler 29 on 58622] org.apache.hadoop.ipc.Server: IPC Server handler 29 on 58622, call statusUpdate(attempt_1445094324383_0003_m_000000_0, org.apache.hadoop.mapred.MapTaskStatus@cdcdbf7), rpc version=2, client version=19, methodsFingerPrint=937413979 from 10"
+     }
+    ]
+   },
+   {
+    "rank": 2,
+    "template_id": "HT188",
+    "template": "Container complete event for unknown container id <HID>",
+    "count": 1,
+    "score": 3.5835,
+    "lines": [
+     {
+      "line_id": "hadoop/application_1445094324383_0003/container_1445094324383_0003_01_000001#L267",
+      "text": "2015-10-17 23:08:08,311 ERROR [RMCommunicator Allocator] org.apache.hadoop.mapreduce.v2.app.rm.RMContainerAllocator: Container complete event for unknown container id container_1445094324383_0003_01_000012"
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "template_id": "HU44b9299fd7",
+    "template": "IPC Server handler 29 on 58622 caught an exception",
+    "count": 1,
+    "score": 3.5835,
+    "lines": [
+     {
+      "line_id": "hadoop/application_1445094324383_0003/container_1445094324383_0003_01_000001#L1303",
+      "text": "2015-10-17 23:12:21,506 INFO [IPC Server handler 29 on 58622] org.apache.hadoop.ipc.Server: IPC Server handler 29 on 58622 caught an exception"
+     }
+    ]
+   },
+   {
+    "rank": 4,
+    "template_id": "HT181",
+    "template": "Diagnostics report from <HID>: <*> <*> <*> <*> <*> <*>",
+    "count": 2,
+    "score": 1.7918,
+    "lines": [
+     {
+      "line_id": "hadoop/application_1445094324383_0003/container_1445094324383_0003_01_000001#L1235",
+      "text": "2015-10-17 23:12:16,521 INFO [AsyncDispatcher event handler] org.apache.hadoop.mapreduce.v2.app.job.impl.TaskAttemptImpl: Diagnostics report from attempt_1445094324383_0003_m_000004_1: Container released on a *lost* node"
+     },
+     {
+      "line_id": "hadoop/application_1445094324383_0003/container_1445094324383_0003_01_000001#L1237",
+      "text": "2015-10-17 23:12:16,521 INFO [AsyncDispatcher event handler] org.apache.hadoop.mapreduce.v2.app.job.impl.TaskAttemptImpl: Diagnostics report from attempt_1445094324383_0003_m_000006_1: Container released on a *lost* node"
+     }
+    ]
+   },
+   {
+    "rank": 5,
+    "template_id": "HT183",
+    "template": "Killing taskAttempt:<HID> because it is running on unusable <*>",
+    "count": 2,
+    "score": 1.7918,
+    "lines": [
+     {
+      "line_id": "hadoop/application_1445094324383_0003/container_1445094324383_0003_01_000001#L1228",
+      "text": "2015-10-17 23:12:16,521 INFO [RMCommunicator Allocator] org.apache.hadoop.mapreduce.v2.app.rm.RMContainerAllocator: Killing taskAttempt:attempt_1445094324383_0003_m_000006_1 because it is running on unusable node:MININT-75DGDAM1.fareast.corp.microsoft.com:58497"
+     },
+     {
+      "line_id": "hadoop/application_1445094324383_0003/container_1445094324383_0003_01_000001#L1229",
+      "text": "2015-10-17 23:12:16,521 INFO [RMCommunicator Allocator] org.apache.hadoop.mapreduce.v2.app.rm.RMContainerAllocator: Killing taskAttempt:attempt_1445094324383_0003_m_000004_1 because it is running on unusable node:MININT-75DGDAM1.fareast.corp.microsoft.com:58497"
+     }
+    ]
+   },
+   {
+    "rank": 6,
+    "template_id": "HT189",
+    "template": "Cannot assign container Container: [ContainerId: <HID>, NodeId: <*> NodeHttpAddress: <*> Resource: <memory:1024, vCores:1>, Priority: <*> Token: Token { kind: ContainerToken, service: <IP> }, ] for a map as either container memory less than required <memory:1024, vCores:1> or no pending map tasks - maps.isEmpty=true",
+    "count": 1,
+    "score": 1.7918,
+    "lines": [
+     {
+      "line_id": "hadoop/application_1445094324383_0003/container_1445094324383_0003_01_000001#L249",
+      "text": "2015-10-17 23:08:07,139 INFO [RMCommunicator Allocator] org.apache.hadoop.mapreduce.v2.app.rm.RMContainerAllocator: Cannot assign container Container: [ContainerId: container_1445094324383_0003_01_000012, NodeId: MININT-FNANLI5.fareast.corp.microsoft.com:52368, NodeHttpAddress: MININT-FNANLI5.fareas"
+     }
+    ]
+   },
+   {
+    "rank": 7,
+    "template_id": "HT237",
+    "template": "Ignoring obsolete output of <*> map-task: '<HID>'",
+    "count": 2,
+    "score": 1.7918,
+    "lines": [
+     {
+      "line_id": "hadoop/application_1445094324383_0003/container_1445094324383_0003_01_000013#L38",
+      "text": "2015-10-17 23:12:19,193 INFO [EventFetcher for fetching Map Completion Events] org.apache.hadoop.mapreduce.task.reduce.ShuffleSchedulerImpl: Ignoring obsolete output of KILLED map-task: 'attempt_1445094324383_0003_m_000006_1'"
+     },
+     {
+      "line_id": "hadoop/application_1445094324383_0003/container_1445094324383_0003_01_000013#L39",
+      "text": "2015-10-17 23:12:19,193 INFO [EventFetcher for fetching Map Completion Events] org.apache.hadoop.mapreduce.task.reduce.ShuffleSchedulerImpl: Ignoring obsolete output of KILLED map-task: 'attempt_1445094324383_0003_m_000004_1'"
+     }
+    ]
+   },
+   {
+    "rank": 8,
+    "template_id": "HT239",
+    "template": "Before Scheduling: <*> <*> <*> <*> AssignedReds:0 <*> CompletedReds:0 ContAlloc:11 ContRel:1 <*> <*>",
+    "count": 4,
+    "score": 1.7918,
+    "lines": [
+     {
+      "line_id": "hadoop/application_1445094324383_0003/container_1445094324383_0003_01_000001#L500",
+      "text": "2015-10-17 23:09:23,704 INFO [RMCommunicator Allocator] org.apache.hadoop.mapreduce.v2.app.rm.RMContainerAllocator: Before Scheduling: PendingReds:1 ScheduledMaps:0 ScheduledReds:0 AssignedMaps:10 AssignedReds:0 CompletedMaps:1 CompletedReds:0 ContAlloc:11 ContRel:1 HostLocal:7 RackLocal:3"
+     },
+     {
+      "line_id": "hadoop/application_1445094324383_0003/container_1445094324383_0003_01_000001#L515",
+      "text": "2015-10-17 23:09:24,735 INFO [RMCommunicator Allocator] org.apache.hadoop.mapreduce.v2.app.rm.RMContainerAllocator: Before Scheduling: PendingReds:0 ScheduledMaps:1 ScheduledReds:1 AssignedMaps:10 AssignedReds:0 CompletedMaps:1 CompletedReds:0 ContAlloc:11 ContRel:1 HostLocal:7 RackLocal:3"
+     },
+     {
+      "line_id": "hadoop/application_1445094324383_0003/container_1445094324383_0003_01_000001#L617",
+      "text": "2015-10-17 23:10:01,314 INFO [RMCommunicator Allocator] org.apache.hadoop.mapreduce.v2.app.rm.RMContainerAllocator: Before Scheduling: PendingReds:0 ScheduledMaps:1 ScheduledReds:1 AssignedMaps:9 AssignedReds:0 CompletedMaps:2 CompletedReds:0 ContAlloc:11 ContRel:1 HostLocal:7 RackLocal:3"
+     }
+    ]
+   },
+   {
+    "rank": 9,
+    "template_id": "HT313",
+    "template": "After Scheduling: PendingReds:0 ScheduledMaps:0 ScheduledReds:0 AssignedMaps:0 <*> CompletedMaps:10 <*> <*> <*> <*> <*>",
+    "count": 1,
+    "score": 1.7918,
+    "lines": [
+     {
+      "line_id": "hadoop/application_1445094324383_0003/container_1445094324383_0003_01_000001#L2131",
+      "text": "2015-10-17 23:28:00,331 INFO [RMCommunicator Allocator] org.apache.hadoop.mapreduce.v2.app.rm.RMContainerAllocator: After Scheduling: PendingReds:0 ScheduledMaps:0 ScheduledReds:0 AssignedMaps:0 AssignedReds:0 CompletedMaps:10 CompletedReds:1 ContAlloc:18 ContRel:1 HostLocal:9 RackLocal:7"
+     }
+    ]
+   },
+   {
+    "rank": 10,
+    "template_id": "HT180",
+    "template": "All maps assigned. Ramping up all remaining reduces:1",
+    "count": 1,
+    "score": 1.0986,
+    "lines": [
+     {
+      "line_id": "hadoop/application_1445094324383_0003/container_1445094324383_0003_01_000001#L503",
+      "text": "2015-10-17 23:09:23,704 INFO [RMCommunicator Allocator] org.apache.hadoop.mapreduce.v2.app.rm.RMContainerAllocator: All maps assigned. Ramping up all remaining reduces:1"
+     }
+    ]
+   }
+  ],
+  "passages": [
+   {
+    "passage_id": "doc:hadoop-mapreduce-client-core/MapredAppMasterRest.md#79",
+    "title": "MapReduce Application Master REST API's.",
+    "section": "MapReduce Application Master REST API's. > Task Attempt State API > Response Examples",
+    "text": "PUT http://proxy-http-address:port/proxy/application_1429692837321_0001/ws/v1/mapreduce/jobs/job_1429692837321_0001/tasks/task_1429692837321_0001_m_000000/attempts/attempt_1429692837321_0001_m_000000_0/state\n\nRequest Body:\n\n<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n    <jobTaskAttemptState>\n      <state>KILLED</state>\n    </jobTaskAttemptState>\n\nResponse Header:\n\nHTTP/1.1 200 OK\n    Content-Type: application/xml\n    Server: Jetty(6.1.26)\n    Content-Length: 121\n\nResponse Body:\n\n<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n    <jobTaskAttemptState>\n      <state>KILLED</state>\n    </jobTaskAttemptState>\n\n**Unauthorized Error Response**\n\nHTTP Request\n\nPUT http://proxy-h",
+    "source_path": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-core/src/site/markdown/MapredAppMasterRest.md"
+   },
+   {
+    "passage_id": "relnotes:hadoop-common/release/0.20.2/RELEASENOTES.0.20.2.md#15",
+    "title": "Apache Hadoop release notes, 0.20.2",
+    "section": "HADOOP-6498 (Blocker): IPC client  bug may cause rpc call hang",
+    "text": "Correct synchronization error in IPC where handler thread could hang if request reader got an error.",
+    "source_path": "hadoop-common-project/hadoop-common/src/site/markdown/release/0.20.2/RELEASENOTES.0.20.2.md"
+   },
+   {
+    "passage_id": "doc:hadoop-mapreduce-client-core/MapredAppMasterRest.md#78",
+    "title": "MapReduce Application Master REST API's.",
+    "section": "MapReduce Application Master REST API's. > Task Attempt State API > Response Examples",
+    "text": "**JSON responses**\n\nHTTP Request\n\nGET http://proxy-http-address:port/proxy/application_1429692837321_0001/ws/v1/mapreduce/jobs/job_1429692837321_0001/tasks/task_1429692837321_0001_m_000000/attempts/attempt_1429692837321_0001_m_000000_0/state\n\nResponse Header:\n\nHTTP/1.1 200 OK\n    Content-Type: application/json\n    Server: Jetty(6.1.26)\n    Content-Length: 20\n\nResponse Body:\n\n{\n      \"state\":\"STARTING\"\n    }\n\nHTTP Request\n\nPUT http://proxy-http-address:port/proxy/application_1429692837321_0001/ws/v1/mapreduce/jobs/job_1429692837321_0001/tasks/task_1429692837321_0001_m_000000/attempts/attempt_1429692837321_0001_m_000000_0/state\n\nRequest Body:\n\n{\n      \"state\":\"KILLED\"\n    }\n\nResponse Header:\n\n",
+    "source_path": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-core/src/site/markdown/MapredAppMasterRest.md"
+   },
+   {
+    "passage_id": "doc:hadoop-mapreduce-client-hs/HistoryServerRest.md#68",
+    "title": "MapReduce History Server REST API's.",
+    "section": "MapReduce History Server REST API's. > MapReduce API's > Task Attempt API > Elements of the *taskAttempt* object",
+    "text": "MapReduce History Server REST API's. > MapReduce API's > Task Attempt API > Query Parameters Supported: MapReduce History Server REST API's. > MapReduce API's > Task Attempt API > HTTP Operations Supported: * GET\n\nNone\n\n| Item | Data Type | Description |\n|:---- |:---- |:---- |\n| id | string | The task id |\n| rack | string | The rack |\n| state | string | The state of the task attempt - valid values are: NEW, UNASSIGNED, ASSIGNED, RUNNING, COMMIT\\_PENDING, SUCCESS\\_CONTAINER\\_CLEANUP, SUCCEEDED, FAIL\\_CONTAINER\\_CLEANUP, FAIL\\_TASK\\_CLEANUP, FAILED, KILL\\_CONTAINER\\_CLEANUP, KILL\\_TASK\\_CLEANUP, KILLED |\n| type | string | The type of task |\n| assignedContainerId | string | The container id thi",
+    "source_path": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-hs/src/site/markdown/HistoryServerRest.md"
+   },
+   {
+    "passage_id": "changelog:hadoop-common/release/0.23.5/CHANGELOG.0.23.5.md#4",
+    "title": "Apache Hadoop changelog, Release 0.23.5 - 2012-11-29",
+    "section": "Bug fixes",
+    "text": "YARN-177 (Critical) [capacityscheduler]: CapacityScheduler - adding a queue while the RM is running has wacky results\nYARN-178 (Critical): Fix custom ProcessTree instance creation\nYARN-180 (Critical) [capacityscheduler]: Capacity scheduler - containers that get reserved create container token to early\nYARN-139 (Major) [api]: Interrupted Exception within AsyncDispatcher leads to user confusion\nMAPREDUCE-4741 (Minor) [applicationmaster, mrv2]: WARN and ERROR messages logged during normal AM shutdown\nMAPREDUCE-4730 (Blocker) [applicationmaster, mrv2]: AM crashes due to OOM while serving up map task completion events\nMAPREDUCE-4748 (Blocker) [mrv2]: Invalid event: T\\_ATTEMPT\\_SUCCEEDED at SUCCEE",
+    "source_path": "hadoop-common-project/hadoop-common/src/site/markdown/release/0.23.5/CHANGELOG.0.23.5.md"
+   }
+  ],
+  "query": "IPC Server handler 29 on 58622, call statusUpdate(attempt_1445094324383_0003_m_000000_0, org.apache.hadoop.mapred.MapTaskStatus@cdcdbf7), rpc version=2, client version=19, methodsFingerPrint=937413979 from 10.86.169.121:52490 Call#68 Retry#0: output error\nContainer complete event for unknown container id\nIPC Server handler 29 on 58622 caught an exception\nDiagnostics report from :\nKilling taskAttempt: because it is running on unusable"
+ },
+ "hypotheses": {
+  "insufficient_evidence": false,
+  "hypotheses": [
+   {
+    "rank": 1,
+    "cause_category": "machine_down",
+    "claim": "Task attempts were killed because they were running on a node that became unusable or lost.",
+    "evidence": [
+     {
+      "line_id": "hadoop/application_1445094324383_0003/container_1445094324383_0003_01_000001#L1228",
+      "quote": "because it is running on unusable node:MININT-75DGDAM1.fareast.corp.microsoft.com:58497"
+     },
+     {
+      "line_id": "hadoop/application_1445094324383_0003/container_1445094324383_0003_01_000001#L1235",
+      "quote": "Diagnostics report from attempt_1445094324383_0003_m_000004_1: Container released on a *lost* node"
+     }
+    ],
+    "passage_ids": [],
+    "fix": "",
+    "fix_passage_id": "",
+    "fix_quote": "",
+    "confidence": "high"
+   }
+  ]
+ },
+ "report": {
+  "session_id": "application_1445094324383_0003",
+  "insufficient_evidence": false,
+  "accepted": [
+   {
+    "hypothesis": {
+     "rank": 1,
+     "cause_category": "machine_down",
+     "claim": "Task attempts were killed because they were running on a node that became unusable or lost.",
+     "evidence": [
+      {
+       "line_id": "hadoop/application_1445094324383_0003/container_1445094324383_0003_01_000001#L1228",
+       "quote": "because it is running on unusable node:MININT-75DGDAM1.fareast.corp.microsoft.com:58497"
+      },
+      {
+       "line_id": "hadoop/application_1445094324383_0003/container_1445094324383_0003_01_000001#L1235",
+       "quote": "Diagnostics report from attempt_1445094324383_0003_m_000004_1: Container released on a *lost* node"
+      }
+     ],
+     "passage_ids": [],
+     "fix": "",
+     "fix_passage_id": "",
+     "fix_quote": "",
+     "confidence": "high"
+    },
+    "verifier": {
+     "fix_removed": false,
+     "layer1_failed": [],
+     "layer2": {
+      "reason": "The cited log lines explicitly state that task attempts were killed because they were running on an unusable node and a lost node.",
+      "verdict": "supported",
+      "fix_applies": "no_fix"
+     },
+     "reasons": [],
+     "warnings": []
+    },
+    "final_rank": 1
+   }
+  ],
+  "rejected": []
+ },
+ "steps": [
+  {
+   "node": "parse",
+   "seconds": 0.007,
+   "llm_calls": 0,
+   "cached_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_latency_s": 0
+  },
+  {
+   "node": "retrieve",
+   "seconds": 4.278,
+   "llm_calls": 0,
+   "cached_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_latency_s": 0
+  },
+  {
+   "node": "hypothesize",
+   "seconds": 0.043,
+   "llm_calls": 1,
+   "cached_calls": 1,
+   "input_tokens": 4913,
+   "output_tokens": 359,
+   "llm_latency_s": 5.223
+  },
+  {
+   "node": "verify",
+   "seconds": 0.041,
+   "llm_calls": 1,
+   "cached_calls": 1,
+   "input_tokens": 533,
+   "output_tokens": 55,
+   "llm_latency_s": 0.94
+  },
+  {
+   "node": "report",
+   "seconds": 0.0,
+   "llm_calls": 0,
+   "cached_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_latency_s": 0
+  }
+ ],
+ "single_agent": {
+  "report": {
+   "session_id": "application_1445094324383_0003",
+   "insufficient_evidence": false,
+   "accepted": [
+    {
+     "hypothesis": {
+      "rank": 1,
+      "cause_category": "machine_down",
+      "claim": "Task attempts were killed because they were running on a node that became unusable or lost.",
+      "evidence": [
+       {
+        "line_id": "hadoop/application_1445094324383_0003/container_1445094324383_0003_01_000001#L1228",
+        "quote": "because it is running on unusable node:MININT-75DGDAM1.fareast.corp.microsoft.com:58497"
+       },
+       {
+        "line_id": "hadoop/application_1445094324383_0003/container_1445094324383_0003_01_000001#L1235",
+        "quote": "Diagnostics report from attempt_1445094324383_0003_m_000004_1: Container released on a *lost* node"
+       }
+      ],
+      "passage_ids": [],
+      "fix": "",
+      "fix_passage_id": "",
+      "fix_quote": "",
+      "confidence": "high"
+     },
+     "verifier": null,
+     "final_rank": 1
+    }
+   ],
+   "rejected": []
+  },
+  "steps": [
+   {
+    "node": "parse+retrieve",
+    "seconds": 4.203,
+    "llm_calls": 0,
+    "cached_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "llm_latency_s": 0
+   },
+   {
+    "node": "single_llm",
+    "seconds": 0.002,
+    "llm_calls": 1,
+    "cached_calls": 1,
+    "input_tokens": 4913,
+    "output_tokens": 359,
+    "llm_latency_s": 5.223
+   }
+  ]
+ },
+ "notices": [
+  "Log lines: Loghub Hadoop dataset (https://github.com/logpai/loghub), free for research or academic work. Cite: J. Zhu, S. He, P. He, J. Liu, M. R. Lyu. Loghub: A Large Collection of System Log Datasets for AI-driven Log Analytics. ISSRE 2023. Full notice: demo_cache/LOGHUB_LICENSE.txt.",
+  "Passages: Apache Hadoop documentation, Apache License 2.0 (https://github.com/apache/hadoop, commit 84f6d39); source path shown on each passage."
+ ]
+}

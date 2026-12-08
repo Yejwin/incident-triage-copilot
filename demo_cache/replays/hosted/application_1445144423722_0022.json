@@ -1,0 +1,430 @@
+{
+ "mode": "replayed",
+ "provider": "hosted",
+ "agent_model": "gemini/gemini-3.5-flash-lite",
+ "judge_model": "gemini/gemini-3.5-flash-lite",
+ "prompt_version": "v2",
+ "label": "Network disconnection",
+ "split": "test",
+ "score": {
+  "top1": 1,
+  "top3": 1,
+  "abstain": 0,
+  "wrong_confident": 0,
+  "n_accepted": 1,
+  "n_rejected": 0
+ },
+ "source": "final test evaluation (docs/results.md, rootcause_test_hosted_v2_final), rebuilt from the on-disk LLM cache with offline clients",
+ "built": "2026-12-08",
+ "session_id": "application_1445144423722_0022",
+ "incident": {
+  "session_id": "application_1445144423722_0022",
+  "n_lines": 3628,
+  "clusters": [
+   {
+    "rank": 1,
+    "template_id": "HT193",
+    "template": "Communication exception: java.io.IOException: Failed on local exception: java.io.IOException: An existing connection was forcibly closed by the remote host; Host Details : local host is: <*> destination host is: <*>",
+    "count": 2,
+    "score": 3.5835,
+    "lines": [
+     {
+      "line_id": "hadoop/application_1445144423722_0022/container_1445144423722_0022_01_000006#L48",
+      "text": "2015-10-18 18:05:24,491 INFO [communication thread] org.apache.hadoop.mapred.Task: Communication exception: java.io.IOException: Failed on local exception: java.io.IOException: An existing connection was forcibly closed by the remote host; Host Details : local host is: \"MININT-FNANLI5/127.0.0.1\"; de"
+     },
+     {
+      "line_id": "hadoop/application_1445144423722_0022/container_1445144423722_0022_01_000008#L42",
+      "text": "2015-10-18 18:05:24,382 INFO [communication thread] org.apache.hadoop.mapred.Task: Communication exception: java.io.IOException: Failed on local exception: java.io.IOException: An existing connection was forcibly closed by the remote host; Host Details : local host is: \"MININT-FNANLI5/127.0.0.1\"; de"
+     }
+    ]
+   },
+   {
+    "rank": 2,
+    "template_id": "HU8120b34a6b",
+    "template": "Process Thread Dump: Communication exception",
+    "count": 2,
+    "score": 3.5835,
+    "lines": [
+     {
+      "line_id": "hadoop/application_1445144423722_0022/container_1445144423722_0022_01_000006#L147",
+      "text": "2015-10-18 18:05:50,587 INFO [communication thread] org.apache.hadoop.mapred.Task: Process Thread Dump: Communication exception"
+     },
+     {
+      "line_id": "hadoop/application_1445144423722_0022/container_1445144423722_0022_01_000008#L141",
+      "text": "2015-10-18 18:05:50,540 INFO [communication thread] org.apache.hadoop.mapred.Task: Process Thread Dump: Communication exception"
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "template_id": "HUde13c72f3e",
+    "template": "Communication exception: java.net.NoRouteToHostException: No Route to Host from  MININT-FNANLI5/127.0.0.1 to 10.190.173.170:29630 failed on socket timeout exception: java.net.NoRouteToHostException: No route to host: no further information; For more details see:  http://wiki.apache.org/hadoop/NoRouteToHost",
+    "count": 4,
+    "score": 3.5835,
+    "lines": [
+     {
+      "line_id": "hadoop/application_1445144423722_0022/container_1445144423722_0022_01_000006#L85",
+      "text": "2015-10-18 18:05:37,539 INFO [communication thread] org.apache.hadoop.mapred.Task: Communication exception: java.net.NoRouteToHostException: No Route to Host from  MININT-FNANLI5/127.0.0.1 to 10.190.173.170:29630 failed on socket timeout exception: java.net.NoRouteToHostException: No route to host: "
+     },
+     {
+      "line_id": "hadoop/application_1445144423722_0022/container_1445144423722_0022_01_000006#L121",
+      "text": "2015-10-18 18:05:50,587 INFO [communication thread] org.apache.hadoop.mapred.Task: Communication exception: java.net.NoRouteToHostException: No Route to Host from  MININT-FNANLI5/127.0.0.1 to 10.190.173.170:29630 failed on socket timeout exception: java.net.NoRouteToHostException: No route to host: "
+     },
+     {
+      "line_id": "hadoop/application_1445144423722_0022/container_1445144423722_0022_01_000008#L79",
+      "text": "2015-10-18 18:05:37,430 INFO [communication thread] org.apache.hadoop.mapred.Task: Communication exception: java.net.NoRouteToHostException: No Route to Host from  MININT-FNANLI5/127.0.0.1 to 10.190.173.170:29630 failed on socket timeout exception: java.net.NoRouteToHostException: No route to host: "
+     }
+    ]
+   },
+   {
+    "rank": 4,
+    "template_id": "HT220",
+    "template": "Slow ReadProcessor read fields took <*> (threshold=30000ms); ack: seqno: -2 status: SUCCESS status: ERROR downstreamAckTimeNanos: 0, targets: [<IP>, <IP>]",
+    "count": 1,
+    "score": 2.7465,
+    "lines": [
+     {
+      "line_id": "hadoop/application_1445144423722_0022/container_1445144423722_0022_01_000001#L1087",
+      "text": "2015-10-18 18:05:27,553 WARN [ResponseProcessor for block BP-1347369012-10.190.173.170-1444972147527:blk_1073743510_2729] org.apache.hadoop.hdfs.DFSClient: Slow ReadProcessor read fields took 48905ms (threshold=30000ms); ack: seqno: -2 status: SUCCESS status: ERROR downstreamAckTimeNanos: 0, targets"
+     }
+    ]
+   },
+   {
+    "rank": 5,
+    "template_id": "HU055df70630",
+    "template": "Last retry, killing attempt_1445144423722_0022_m_000004_0",
+    "count": 2,
+    "score": 2.6876,
+    "lines": [
+     {
+      "line_id": "hadoop/application_1445144423722_0022/container_1445144423722_0022_01_000006#L279",
+      "text": "2015-10-18 18:05:50,587 WARN [communication thread] org.apache.hadoop.mapred.Task: Last retry, killing attempt_1445144423722_0022_m_000004_0"
+     },
+     {
+      "line_id": "hadoop/application_1445144423722_0022/container_1445144423722_0022_01_000008#L273",
+      "text": "2015-10-18 18:05:50,540 WARN [communication thread] org.apache.hadoop.mapred.Task: Last retry, killing attempt_1445144423722_0022_m_000006_0"
+     }
+    ]
+   },
+   {
+    "rank": 6,
+    "template_id": "HT172",
+    "template": "Exception in createBlockOutputStream",
+    "count": 1,
+    "score": 2.1972,
+    "lines": [
+     {
+      "line_id": "hadoop/application_1445144423722_0022/container_1445144423722_0022_01_000012#L90",
+      "text": "2015-10-18 18:10:13,841 INFO [Thread-125] org.apache.hadoop.hdfs.DFSClient: Exception in createBlockOutputStream"
+     }
+    ]
+   },
+   {
+    "rank": 7,
+    "template_id": "HT181",
+    "template": "Diagnostics report from <HID>: <*> <*> <*> <*> <*> <*>",
+    "count": 2,
+    "score": 1.7918,
+    "lines": [
+     {
+      "line_id": "hadoop/application_1445144423722_0022/container_1445144423722_0022_01_000001#L2062",
+      "text": "2015-10-18 18:17:04,365 INFO [AsyncDispatcher event handler] org.apache.hadoop.mapreduce.v2.app.job.impl.TaskAttemptImpl: Diagnostics report from attempt_1445144423722_0022_m_000006_0: Container released on a *lost* node"
+     },
+     {
+      "line_id": "hadoop/application_1445144423722_0022/container_1445144423722_0022_01_000001#L2064",
+      "text": "2015-10-18 18:17:04,365 INFO [AsyncDispatcher event handler] org.apache.hadoop.mapreduce.v2.app.job.impl.TaskAttemptImpl: Diagnostics report from attempt_1445144423722_0022_m_000004_0: Container released on a *lost* node"
+     }
+    ]
+   },
+   {
+    "rank": 8,
+    "template_id": "HT182",
+    "template": "Retrying connect to server: <*> Already tried <*> time(s); maxRetries=45",
+    "count": 112,
+    "score": 1.7918,
+    "lines": [
+     {
+      "line_id": "hadoop/application_1445144423722_0022/container_1445144423722_0022_01_000001#L1938",
+      "text": "2015-10-18 18:09:48,650 INFO [ContainerLauncher #9] org.apache.hadoop.ipc.Client: Retrying connect to server: MININT-FNANLI5.fareast.corp.microsoft.com/10.86.169.121:52368. Already tried 0 time(s); maxRetries=45"
+     },
+     {
+      "line_id": "hadoop/application_1445144423722_0022/container_1445144423722_0022_01_000001#L1943",
+      "text": "2015-10-18 18:09:51,344 INFO [ContainerLauncher #0] org.apache.hadoop.ipc.Client: Retrying connect to server: MININT-FNANLI5.fareast.corp.microsoft.com/10.86.169.121:52368. Already tried 0 time(s); maxRetries=45"
+     },
+     {
+      "line_id": "hadoop/application_1445144423722_0022/container_1445144423722_0022_01_000001#L1952",
+      "text": "2015-10-18 18:10:08,654 INFO [ContainerLauncher #9] org.apache.hadoop.ipc.Client: Retrying connect to server: MININT-FNANLI5.fareast.corp.microsoft.com/10.86.169.121:52368. Already tried 1 time(s); maxRetries=45"
+     }
+    ]
+   },
+   {
+    "rank": 9,
+    "template_id": "HT183",
+    "template": "Killing taskAttempt:<HID> because it is running on unusable <*>",
+    "count": 2,
+    "score": 1.7918,
+    "lines": [
+     {
+      "line_id": "hadoop/application_1445144423722_0022/container_1445144423722_0022_01_000001#L2058",
+      "text": "2015-10-18 18:17:04,365 INFO [RMCommunicator Allocator] org.apache.hadoop.mapreduce.v2.app.rm.RMContainerAllocator: Killing taskAttempt:attempt_1445144423722_0022_m_000004_0 because it is running on unusable node:MININT-FNANLI5.fareast.corp.microsoft.com:52368"
+     },
+     {
+      "line_id": "hadoop/application_1445144423722_0022/container_1445144423722_0022_01_000001#L2059",
+      "text": "2015-10-18 18:17:04,365 INFO [RMCommunicator Allocator] org.apache.hadoop.mapreduce.v2.app.rm.RMContainerAllocator: Killing taskAttempt:attempt_1445144423722_0022_m_000006_0 because it is running on unusable node:MININT-FNANLI5.fareast.corp.microsoft.com:52368"
+     }
+    ]
+   },
+   {
+    "rank": 10,
+    "template_id": "HT184",
+    "template": "Retrying connect to server: <*> Already tried <*> time(s); retry policy is RetryUpToMaximumCountWithFixedSleep(maxRetries=10, sleepTime=1000 MILLISECONDS)",
+    "count": 40,
+    "score": 1.7918,
+    "lines": [
+     {
+      "line_id": "hadoop/application_1445144423722_0022/container_1445144423722_0022_01_000006#L75",
+      "text": "2015-10-18 18:05:28,523 INFO [communication thread] org.apache.hadoop.ipc.Client: Retrying connect to server: 10.190.173.170/10.190.173.170:29630. Already tried 0 time(s); retry policy is RetryUpToMaximumCountWithFixedSleep(maxRetries=10, sleepTime=1000 MILLISECONDS)"
+     },
+     {
+      "line_id": "hadoop/application_1445144423722_0022/container_1445144423722_0022_01_000006#L76",
+      "text": "2015-10-18 18:05:29,538 INFO [communication thread] org.apache.hadoop.ipc.Client: Retrying connect to server: 10.190.173.170/10.190.173.170:29630. Already tried 1 time(s); retry policy is RetryUpToMaximumCountWithFixedSleep(maxRetries=10, sleepTime=1000 MILLISECONDS)"
+     },
+     {
+      "line_id": "hadoop/application_1445144423722_0022/container_1445144423722_0022_01_000006#L77",
+      "text": "2015-10-18 18:05:30,538 INFO [communication thread] org.apache.hadoop.ipc.Client: Retrying connect to server: 10.190.173.170/10.190.173.170:29630. Already tried 2 time(s); retry policy is RetryUpToMaximumCountWithFixedSleep(maxRetries=10, sleepTime=1000 MILLISECONDS)"
+     }
+    ]
+   }
+  ],
+  "passages": [
+   {
+    "passage_id": "doc:hadoop-common/filesystem/filesystem.md#84",
+    "title": "class `org.apache.hadoop.fs.FileSystem`",
+    "section": "class `org.apache.hadoop.fs.FileSystem` > <a name=\"RemoteIterator\"></a> interface `RemoteIterator`",
+    "text": "The `RemoteIterator` interface is used as a remote-access equivalent\nto `java.util.Iterator`, allowing the caller to iterate through a finite sequence\nof remote data elements.\n\nThe core differences are\n\n1. `Iterator`'s optional `void remove()` method is not supported.\n2. For those methods which are supported, `IOException` exceptions\nmay be raised.\n\n```java\npublic interface RemoteIterator<E> {\n  boolean hasNext() throws IOException;\n  E next() throws IOException;\n}\n```\n\nThe basic view of the interface is that `hasNext()` being true implies\nthat `next()` will successfully return the next entry in the list:\n\n```\nwhile hasNext(): next()\n```\n\nEqually, a successful call to `next()` implies that h",
+    "source_path": "hadoop-common-project/hadoop-common/src/site/markdown/filesystem/filesystem.md"
+   },
+   {
+    "passage_id": "doc:hadoop-azure-datalake/troubleshooting_adl.md#4",
+    "title": "Troubleshooting ADL",
+    "section": "Troubleshooting ADL > Error messages > `UnknownHostException : yourcontainer.azuredatalakestore.net`",
+    "text": "```\nOperation MKDIRS failed with exception java.net.UnknownHostException : yourcontainer.azuredatalakestore.net\nLast encountered exception thrown after 5 tries. [java.net.UnknownHostException,java.net.UnknownHostException,java.net.UnknownHostException,java.net.UnknownHostException,java.net.UnknownHostException]\n  [ServerRequestId:null]\n  at com.microsoft.azure.datalake.store.ADLStoreClient.getExceptionFromResponse(ADLStoreClient.java:1147)\n  at com.microsoft.azure.datalake.store.ADLStoreClient.createDirectory(ADLStoreClient.java:582)\n  at org.apache.hadoop.fs.adl.AdlFileSystem.mkdirs(AdlFileSystem.java:598)\n  at org.apache.hadoop.fs.FileSystem.mkdirs(FileSystem.java:2305)\n  at org.apache.had",
+    "source_path": "hadoop-tools/hadoop-azure-datalake/src/site/markdown/troubleshooting_adl.md"
+   },
+   {
+    "passage_id": "doc:hadoop-yarn-site/TimelineServer.md#18",
+    "title": "The YARN Timeline Server",
+    "section": "The YARN Timeline Server > <a name=\"Deployment\"></a>Deployment > <a name=\"Publishing_of_application_specific_data\"></a> Publishing application specific data",
+    "text": "} catch (IOException e) {\n      // Handle the exception\n    } catch (RuntimeException e) {\n      // In Hadoop 2.6, if attempts submit information to the Timeline Server fail more than the retry limit,\n      // a RuntimeException will be raised. This may change in future releases, being\n      // replaced with a IOException that is (or wraps) that which triggered retry failures.\n    } catch (YarnException e) {\n      // Handle the exception\n    } finally {\n      // Stop the Timeline client\n      client.stop();\n    }\n\n1. Publishing of data to Timeline Server is a synchronous operation; the call will not return until successful.\n1. The `TimelineClient` implementation class is a subclass of the YA",
+    "source_path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-site/src/site/markdown/TimelineServer.md"
+   },
+   {
+    "passage_id": "doc:hadoop-aws/tools/hadoop-aws/index.md#34",
+    "title": "Hadoop-AWS module: Integration with Amazon Web Services",
+    "section": "Hadoop-AWS module: Integration with Amazon Web Services > <a name=\"retry_and_recovery\"></a>Retry and Recovery > Unrecoverable Problems: Fail Fast",
+    "text": "* No object/bucket store: `FileNotFoundException`\n* No access permissions: `AccessDeniedException`\n* Network errors considered unrecoverable (`UnknownHostException`,\n `NoRouteToHostException`, `AWSRedirectException`).\n* Interruptions: `InterruptedIOException`, `InterruptedException`.\n* Rejected HTTP requests: `InvalidRequestException`\n\nThese and others are all considered unrecoverable: S3A will make no attempt to recover\nfrom them. The AWS SDK itself may retry before the S3A connector sees the exception.\nAs an example, the SDK will retry on `UnknownHostException` in case it is a transient\nDNS error.",
+    "source_path": "hadoop-tools/hadoop-aws/src/site/markdown/tools/hadoop-aws/index.md"
+   },
+   {
+    "passage_id": "doc:hadoop-common/registry/hadoop-registry.md#26",
+    "title": "The YARN Service Registry",
+    "section": "Registry API > Registry Operations",
+    "text": "/**\n       * Get the status of a path\n       * @param path path to query\n       * @return the status of the path\n       * @throws PathNotFoundException path is not in the registry.\n       * @throws InvalidPathnameException the path is invalid.\n       * @throws IOException Any other IO Exception\n       */\n      RegistryPathStatus stat(String path)\n          throws PathNotFoundException,\n          InvalidPathnameException,\n          IOException;\n\n/**\n       * Probe for a path existing.\n       * This is equivalent to {@link #stat(String)} with\n       * any failure downgraded to a\n       * @param path path to query\n       * @return true if the path was found\n       * @throws IOException\n       *",
+    "source_path": "hadoop-common-project/hadoop-common/src/site/markdown/registry/hadoop-registry.md"
+   }
+  ],
+  "query": "Communication exception: java.io.IOException: Failed on local exception: java.io.IOException: An existing connection was forcibly closed by the remote host; Host Details : local host is: destination host is:\nProcess Thread Dump: Communication exception\nCommunication exception: java.net.NoRouteToHostException: No Route to Host from MININT-FNANLI5/127.0.0.1 to 10.190.173.170:29630 failed on socket timeout exception: java.net.NoRouteToHostException: No route to host: no further information; For more details see: http://wiki.apache.org/hadoop/NoRouteToHost\nSlow ReadProcessor read fields took (threshold=30000ms); ack: seqno: -2 status: SUCCESS status: ERROR downstreamAckTimeNanos: 0, targets: [ , ]\nLast retry, killing attempt_1445144423722_0022_m_000004_0"
+ },
+ "hypotheses": {
+  "insufficient_evidence": false,
+  "hypotheses": [
+   {
+    "rank": 1,
+    "cause_category": "network_disconnection",
+    "claim": "Communication failures and no-route-to-host exceptions occurred between nodes, leading to connection drops and task attempts running on unusable nodes being killed.",
+    "evidence": [
+     {
+      "line_id": "hadoop/application_1445144423722_0022/container_1445144423722_0022_01_000006#L48",
+      "quote": "Communication exception: java.io.IOException: Failed on local exception: java.io.IOException: An existing connection was forcibly closed by the remote host"
+     },
+     {
+      "line_id": "hadoop/application_1445144423722_0022/container_1445144423722_0022_01_000006#L85",
+      "quote": "Communication exception: java.net.NoRouteToHostException: No Route to Host from  MININT-FNANLI5/127.0.0.1 to 10.190.173.170:29630 failed on socket timeout exception"
+     },
+     {
+      "line_id": "hadoop/application_1445144423722_0022/container_1445144423722_0022_01_000001#L2058",
+      "quote": "Killing taskAttempt:attempt_1445144423722_0022_m_000004_0 because it is running on unusable node:MININT-FNANLI5.fareast.corp.microsoft.com:52368"
+     }
+    ],
+    "passage_ids": [
+     "doc:hadoop-aws/tools/hadoop-aws/index.md#34"
+    ],
+    "fix": "Network errors such as NoRouteToHostException are considered unrecoverable; check network connectivity and host routing.",
+    "fix_passage_id": "doc:hadoop-aws/tools/hadoop-aws/index.md#34",
+    "fix_quote": "Network errors considered unrecoverable (UnknownHostException, NoRouteToHostException, AWSRedirectException).",
+    "confidence": "high"
+   }
+  ]
+ },
+ "report": {
+  "session_id": "application_1445144423722_0022",
+  "insufficient_evidence": false,
+  "accepted": [
+   {
+    "hypothesis": {
+     "rank": 1,
+     "cause_category": "network_disconnection",
+     "claim": "Communication failures and no-route-to-host exceptions occurred between nodes, leading to connection drops and task attempts running on unusable nodes being killed.",
+     "evidence": [
+      {
+       "line_id": "hadoop/application_1445144423722_0022/container_1445144423722_0022_01_000006#L48",
+       "quote": "Communication exception: java.io.IOException: Failed on local exception: java.io.IOException: An existing connection was forcibly closed by the remote host"
+      },
+      {
+       "line_id": "hadoop/application_1445144423722_0022/container_1445144423722_0022_01_000006#L85",
+       "quote": "Communication exception: java.net.NoRouteToHostException: No Route to Host from  MININT-FNANLI5/127.0.0.1 to 10.190.173.170:29630 failed on socket timeout exception"
+      },
+      {
+       "line_id": "hadoop/application_1445144423722_0022/container_1445144423722_0022_01_000001#L2058",
+       "quote": "Killing taskAttempt:attempt_1445144423722_0022_m_000004_0 because it is running on unusable node:MININT-FNANLI5.fareast.corp.microsoft.com:52368"
+      }
+     ],
+     "passage_ids": [
+      "doc:hadoop-aws/tools/hadoop-aws/index.md#34"
+     ],
+     "fix": "",
+     "fix_passage_id": "",
+     "fix_quote": "",
+     "confidence": "high"
+    },
+    "verifier": {
+     "fix_removed": true,
+     "layer1_failed": [
+      "fix_traceable"
+     ],
+     "layer2": {
+      "reason": "The cited log lines directly show communication exceptions including a forced connection close and a NoRouteToHostException, as well as task attempts being killed due to running on an unusable node. No fix was suggested.",
+      "verdict": "supported",
+      "fix_applies": "no_fix"
+     },
+     "reasons": [],
+     "warnings": [
+      "fix removed: fix_traceable: fix_quote is not a verbatim span of the fix passage"
+     ]
+    },
+    "final_rank": 1
+   }
+  ],
+  "rejected": []
+ },
+ "steps": [
+  {
+   "node": "parse",
+   "seconds": 0.009,
+   "llm_calls": 0,
+   "cached_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_latency_s": 0
+  },
+  {
+   "node": "retrieve",
+   "seconds": 4.618,
+   "llm_calls": 0,
+   "cached_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_latency_s": 0
+  },
+  {
+   "node": "hypothesize",
+   "seconds": 0.033,
+   "llm_calls": 1,
+   "cached_calls": 1,
+   "input_tokens": 5559,
+   "output_tokens": 622,
+   "llm_latency_s": 4.099
+  },
+  {
+   "node": "verify",
+   "seconds": 0.032,
+   "llm_calls": 1,
+   "cached_calls": 1,
+   "input_tokens": 931,
+   "output_tokens": 72,
+   "llm_latency_s": 1.407
+  },
+  {
+   "node": "report",
+   "seconds": 0.0,
+   "llm_calls": 0,
+   "cached_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_latency_s": 0
+  }
+ ],
+ "single_agent": {
+  "report": {
+   "session_id": "application_1445144423722_0022",
+   "insufficient_evidence": false,
+   "accepted": [
+    {
+     "hypothesis": {
+      "rank": 1,
+      "cause_category": "network_disconnection",
+      "claim": "Communication failures and no-route-to-host exceptions occurred between nodes, leading to connection drops and task attempts running on unusable nodes being killed.",
+      "evidence": [
+       {
+        "line_id": "hadoop/application_1445144423722_0022/container_1445144423722_0022_01_000006#L48",
+        "quote": "Communication exception: java.io.IOException: Failed on local exception: java.io.IOException: An existing connection was forcibly closed by the remote host"
+       },
+       {
+        "line_id": "hadoop/application_1445144423722_0022/container_1445144423722_0022_01_000006#L85",
+        "quote": "Communication exception: java.net.NoRouteToHostException: No Route to Host from  MININT-FNANLI5/127.0.0.1 to 10.190.173.170:29630 failed on socket timeout exception"
+       },
+       {
+        "line_id": "hadoop/application_1445144423722_0022/container_1445144423722_0022_01_000001#L2058",
+        "quote": "Killing taskAttempt:attempt_1445144423722_0022_m_000004_0 because it is running on unusable node:MININT-FNANLI5.fareast.corp.microsoft.com:52368"
+       }
+      ],
+      "passage_ids": [
+       "doc:hadoop-aws/tools/hadoop-aws/index.md#34"
+      ],
+      "fix": "Network errors such as NoRouteToHostException are considered unrecoverable; check network connectivity and host routing.",
+      "fix_passage_id": "doc:hadoop-aws/tools/hadoop-aws/index.md#34",
+      "fix_quote": "Network errors considered unrecoverable (UnknownHostException, NoRouteToHostException, AWSRedirectException).",
+      "confidence": "high"
+     },
+     "verifier": null,
+     "final_rank": 1
+    }
+   ],
+   "rejected": []
+  },
+  "steps": [
+   {
+    "node": "parse+retrieve",
+    "seconds": 4.445,
+    "llm_calls": 0,
+    "cached_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "llm_latency_s": 0
+   },
+   {
+    "node": "single_llm",
+    "seconds": 0.002,
+    "llm_calls": 1,
+    "cached_calls": 1,
+    "input_tokens": 5559,
+    "output_tokens": 622,
+    "llm_latency_s": 4.099
+   }
+  ]
+ },
+ "notices": [
+  "Log lines: Loghub Hadoop dataset (https://github.com/logpai/loghub), free for research or academic work. Cite: J. Zhu, S. He, P. He, J. Liu, M. R. Lyu. Loghub: A Large Collection of System Log Datasets for AI-driven Log Analytics. ISSRE 2023. Full notice: demo_cache/LOGHUB_LICENSE.txt.",
+  "Passages: Apache Hadoop documentation, Apache License 2.0 (https://github.com/apache/hadoop, commit 84f6d39); source path shown on each passage."
+ ]
+}

@@ -1,0 +1,1803 @@
+{
+ "pool_seed": 42,
+ "annotator": "Claude (claude-opus-5-5), LLM judge. NOT a human annotator.",
+ "method": "Blind to retrieval mode; guideline from labels/label_template.html; changelog passages read in full, other passages read from their first 520-650 characters. Round 2 (2026-12-07): 29 newly pooled passages after adding *-default.xml config passages, same rule.",
+ "judged_at": "2026-12-03",
+ "judgments": [
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/0.17.2/CHANGELOG.0.17.2.md#1",
+   "grade": 1
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.0.3-alpha/CHANGELOG.2.0.3-alpha.md#12",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-mapreduce-client-hs/HistoryServerRest.md#68",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#39",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-mapreduce-client-core/MapredAppMasterRest.md#9",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/TimelineServer.md#84",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.8.0/CHANGELOG.2.8.0.md#184",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-mapreduce-client-core/MapredAppMasterRest.md#7",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-mapreduce-client-core/MapredAppMasterRest.md#74",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.0.2-alpha/CHANGELOG.2.0.2-alpha.md#27",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/TimelineServer.md#11",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.0.3-alpha/CHANGELOG.2.0.3-alpha.md#27",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.8.0/CHANGELOG.2.8.0.md#48",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#58",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-mapreduce-client-core/MapredAppMasterRest.md#71",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.7.3/CHANGELOG.2.7.3.md#2",
+   "grade": 1
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "relnotes:hadoop-common/release/0.21.0/RELEASENOTES.0.21.0.md#137",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/3.2.0/CHANGELOG.3.2.0.md#39",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/WebServicesIntro.md#17",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "relnotes:hadoop-common/release/1.0.1/RELEASENOTES.1.0.1.md#0",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/TimelineServer.md#90",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.10.0/CHANGELOG.2.10.0.md#6",
+   "grade": 1
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/3.0.0-alpha1/CHANGELOG.3.0.0-alpha1.md#75",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.6.0/CHANGELOG.2.6.0.md#52",
+   "grade": 1
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "relnotes:hadoop-common/release/0.23.0/RELEASENOTES.0.23.0.md#131",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-common/registry/hadoop-registry.md#27",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/3.0.1/CHANGELOG.3.0.1.md#5",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.7.1/CHANGELOG.2.7.1.md#9",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "relnotes:hadoop-common/release/0.23.7/RELEASENOTES.0.23.7.md#0",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/3.0.1/CHANGELOG.3.0.1.md#8",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#128",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.9.0/CHANGELOG.2.9.0.md#81",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.9.0/CHANGELOG.2.9.0.md#74",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/3.3.0/CHANGELOG.3.3.0.md#20",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/TimelineServer.md#89",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/3.0.0-alpha1/CHANGELOG.3.0.0-alpha1.md#30",
+   "grade": 1
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/FairScheduler.md#9",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "relnotes:hadoop-common/release/0.20.2/RELEASENOTES.0.20.2.md#15",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-hdfs/WebHDFS.md#20",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/3.1.4/CHANGELOG.3.1.4.md#22",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-azure/index.md#14",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#161",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/0.12.0/CHANGELOG.0.12.0.md#2",
+   "grade": 1
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-mapreduce-client-hs/HistoryServerRest.md#49",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.1.0-beta/CHANGELOG.2.1.0-beta.md#2",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/3.3.0/CHANGELOG.3.3.0.md#89",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-common/filesystem/filesystem.md#38",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/TimelineServer.md#87",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#127",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#310",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#52",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.8.0/CHANGELOG.2.8.0.md#74",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-aws/tools/hadoop-aws/troubleshooting_s3a.md#18",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.9.0/CHANGELOG.2.9.0.md#75",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-aws/tools/hadoop-aws/index.md#35",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-sls/SchedulerLoadSimulator.md#25",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-aws/tools/hadoop-aws/troubleshooting_s3a.md#37",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-mapreduce-client-core/MapReduceTutorial.md#38",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-cos/cloud-storage/index.md#10",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#57",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/0.2.0/CHANGELOG.0.2.0.md#2",
+   "grade": 1
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#167",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/0.20.205.0/CHANGELOG.0.20.205.0.md#2",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-mapreduce-client-core/MapReduceTutorial.md#34",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-aws/tools/hadoop-aws/troubleshooting_s3a.md#88",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#309",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-mapreduce-client-core/MapredAppMasterRest.md#79",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-azure/index.md#51",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/3.0.0-alpha1/CHANGELOG.3.0.0-alpha1.md#86",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-aws/tools/hadoop-aws/committer_architecture.md#54",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-cos/cloud-storage/index.md#12",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-common/registry/registry-configuration.md#11",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#124",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.7.4/CHANGELOG.2.7.4.md#9",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.10.0/CHANGELOG.2.10.0.md#31",
+   "grade": 1
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-mapreduce-client-hs/HistoryServerRest.md#10",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/TimelineServer.md#88",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/3.1.4/CHANGELOG.3.1.4.md#16",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-common/filesystem/outputstream.md#10",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-mapreduce-client-hs/HistoryServerRest.md#71",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/3.4.0/CHANGELOG.3.4.0.md#71",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.6.4/CHANGELOG.2.6.4.md#3",
+   "grade": 1
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "relnotes:hadoop-common/release/0.20.1/RELEASENOTES.0.20.1.md#16",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-common/filesystem/outputstream.md#9",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/3.0.0-alpha1/CHANGELOG.3.0.0-alpha1.md#222",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#73",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/0.20.204.0/CHANGELOG.0.20.204.0.md#4",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-mapreduce-client-hs/HistoryServerRest.md#78",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "relnotes:hadoop-common/release/0.19.0/RELEASENOTES.0.19.0.md#34",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.9.0/CHANGELOG.2.9.0.md#48",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/TimelineServer.md#85",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "relnotes:hadoop-common/release/3.1.2/RELEASENOTES.3.1.2.md#2",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#59",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#301",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-mapreduce-client-core/MapReduceTutorial.md#20",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-mapreduce-client-hs/HistoryServerRest.md#8",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-mapreduce-client-hs/HistoryServerRest.md#66",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/yarn-service/Configurations.md#10",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/TimelineServer.md#83",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#170",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-common/filesystem/introduction.md#9",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/3.3.0/CHANGELOG.3.3.0.md#83",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.10.1/CHANGELOG.2.10.1.md#7",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#171",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-aws/tools/hadoop-aws/third_party_stores.md#21",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/0.21.0/CHANGELOG.0.21.0.md#78",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-azure-datalake/troubleshooting_adl.md#6",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/TimelineServer.md#82",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-common/Metrics.md#44",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.8.0/CHANGELOG.2.8.0.md#137",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-common/ClusterSetup.md#12",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#43",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.9.0/CHANGELOG.2.9.0.md#84",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.9.1/CHANGELOG.2.9.1.md#9",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#166",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.9.1/CHANGELOG.2.9.1.md#5",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-mapreduce-client-core/MapredAppMasterRest.md#12",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-azure-datalake/troubleshooting_adl.md#5",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/Federation.md#39",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "relnotes:hadoop-common/release/0.21.0/RELEASENOTES.0.21.0.md#80",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/3.0.0-alpha1/CHANGELOG.3.0.0-alpha1.md#102",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/0.3.0/CHANGELOG.0.3.0.md#2",
+   "grade": 1
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-mapreduce-client-core/MapredAppMasterRest.md#52",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.7.1/CHANGELOG.2.7.1.md#4",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-mapreduce-client-core/MapredAppMasterRest.md#22",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/0.23.11/CHANGELOG.0.23.11.md#0",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/CapacityScheduler.md#34",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-aws/tools/hadoop-aws/committers.md#39",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/3.0.0/CHANGELOG.3.0.0.md#0",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#26",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.1.1-beta/CHANGELOG.2.1.1-beta.md#9",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/3.0.0-alpha1/CHANGELOG.3.0.0-alpha1.md#149",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-common/filesystem/introduction.md#6",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-aws/tools/hadoop-aws/index.md#34",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.10.0/CHANGELOG.2.10.0.md#8",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-common/registry/hadoop-registry.md#25",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.7.3/CHANGELOG.2.7.3.md#15",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-mapreduce-client-core/MapredCommands.md#6",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/0.23.5/CHANGELOG.0.23.5.md#4",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/3.3.0/CHANGELOG.3.3.0.md#43",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-common/Metrics.md#41",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-common/filesystem/filesystem.md#66",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.5.0/CHANGELOG.2.5.0.md#23",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-common/registry/hadoop-registry.md#26",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "relnotes:hadoop-common/release/0.17.2/RELEASENOTES.0.17.2.md#2",
+   "grade": 1
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "relnotes:hadoop-common/release/0.21.0/RELEASENOTES.0.21.0.md#272",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-common/FairCallQueue.md#11",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "relnotes:hadoop-common/release/0.17.0/RELEASENOTES.0.17.0.md#63",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.8.3/CHANGELOG.2.8.3.md#3",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "relnotes:hadoop-common/release/3.2.0/RELEASENOTES.3.2.0.md#17",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-common/Metrics.md#40",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "relnotes:hadoop-common/release/0.20.1/RELEASENOTES.0.20.1.md#5",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.9.0/CHANGELOG.2.9.0.md#40",
+   "grade": 1
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/0.15.0/CHANGELOG.0.15.0.md#8",
+   "grade": 1
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/3.4.0/CHANGELOG.3.4.0.md#13",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#60",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-mapreduce-client-core/MapredAppMasterRest.md#78",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/3.0.0-alpha4/CHANGELOG.3.0.0-alpha4.md#8",
+   "grade": 1
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-mapreduce-client-core/MapredAppMasterRest.md#15",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "relnotes:hadoop-common/release/0.21.0/RELEASENOTES.0.21.0.md#254",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/3.0.0-alpha1/CHANGELOG.3.0.0-alpha1.md#174",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#38",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "relnotes:hadoop-common/release/2.0.3-alpha/RELEASENOTES.2.0.3-alpha.md#5",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/TimelineServer.md#18",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/ResourceManagerHA.md#9",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/3.0.1/CHANGELOG.3.0.1.md#10",
+   "grade": 1
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/3.0.0-alpha2/CHANGELOG.3.0.0-alpha2.md#4",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.4.0/CHANGELOG.2.4.0.md#4",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/0.21.0/CHANGELOG.0.21.0.md#36",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/0.21.0/CHANGELOG.0.21.0.md#7",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-mapreduce-client-core/MapredAppMasterRest.md#17",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#69",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.4.0/CHANGELOG.2.4.0.md#17",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#296",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "relnotes:hadoop-common/release/0.21.0/RELEASENOTES.0.21.0.md#184",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.6.2/CHANGELOG.2.6.2.md#0",
+   "grade": 1
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.8.0/CHANGELOG.2.8.0.md#147",
+   "grade": 1
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/3.0.0-beta1/CHANGELOG.3.0.0-beta1.md#4",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/3.1.0/CHANGELOG.3.1.0.md#2",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/3.3.2/CHANGELOG.3.3.2.md#0",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/0.21.0/CHANGELOG.0.21.0.md#34",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.7.0/CHANGELOG.2.7.0.md#6",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/WebServicesIntro.md#11",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "doc:hadoop-common/filesystem/filesystem.md#84",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "doc:hadoop-common/Metrics.md#41",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "doc:hadoop-common/registry/hadoop-registry.md#26",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "doc:hadoop-aws/tools/hadoop-aws/qualifying_a_new_sdk.md#45",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/0.21.0/CHANGELOG.0.21.0.md#36",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "doc:hadoop-common/filesystem/introduction.md#11",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/0.21.0/CHANGELOG.0.21.0.md#7",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/3.1.4/CHANGELOG.3.1.4.md#16",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/2.7.0/CHANGELOG.2.7.0.md#37",
+   "grade": 1
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "doc:hadoop-common/Metrics.md#44",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/2.0.2-alpha/CHANGELOG.2.0.2-alpha.md#2",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/2.3.0/CHANGELOG.2.3.0.md#16",
+   "grade": 1
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "doc:hadoop-common/Metrics.md#43",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "doc:hadoop-yarn-site/WritingYarnApplications.md#19",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/0.20.203.0/CHANGELOG.0.20.203.0.md#1",
+   "grade": 1
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/3.5.0/CHANGELOG.3.5.0.md#16",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "relnotes:hadoop-common/release/0.20.1/RELEASENOTES.0.20.1.md#3",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "doc:hadoop-azure-datalake/troubleshooting_adl.md#4",
+   "grade": 1
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "doc:hadoop-hdfs/HdfsPermissionsGuide.md#11",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/2.8.3/CHANGELOG.2.8.3.md#3",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "doc:hadoop-yarn-site/TimelineServer.md#18",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/2.8.0/CHANGELOG.2.8.0.md#8",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "doc:hadoop-common/filesystem/outputstream.md#37",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/3.0.0-alpha1/CHANGELOG.3.0.0-alpha1.md#75",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/3.2.2/CHANGELOG.3.2.2.md#12",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/2.7.3/CHANGELOG.2.7.3.md#2",
+   "grade": 1
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/2.8.0/CHANGELOG.2.8.0.md#147",
+   "grade": 1
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/0.18.3/CHANGELOG.0.18.3.md#4",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/0.17.2/CHANGELOG.0.17.2.md#1",
+   "grade": 1
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "doc:hadoop-aws/tools/hadoop-aws/committers.md#39",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/2.7.0/CHANGELOG.2.7.0.md#40",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "doc:hadoop-yarn-site/WritingYarnApplications.md#17",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/0.18.3/CHANGELOG.0.18.3.md#0",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/2.8.0/CHANGELOG.2.8.0.md#114",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/0.21.0/CHANGELOG.0.21.0.md#34",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/2.6.1/CHANGELOG.2.6.1.md#0",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/2.6.2/CHANGELOG.2.6.2.md#1",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/0.23.5/CHANGELOG.0.23.5.md#8",
+   "grade": 1
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "doc:hadoop-aws/tools/hadoop-aws/qualifying_a_new_sdk.md#50",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "doc:hadoop-hdfs/HDFSErasureCoding.md#3",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/3.0.0-alpha1/CHANGELOG.3.0.0-alpha1.md#145",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/2.8.0/CHANGELOG.2.8.0.md#48",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "doc:hadoop-aws/tools/hadoop-aws/troubleshooting_s3a.md#18",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "relnotes:hadoop-common/release/0.17.2/RELEASENOTES.0.17.2.md#2",
+   "grade": 1
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/2.8.0/CHANGELOG.2.8.0.md#92",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/2.7.2/CHANGELOG.2.7.2.md#12",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "doc:hadoop-common/Metrics.md#38",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/2.3.0/CHANGELOG.2.3.0.md#30",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "doc:hadoop-azure-datalake/troubleshooting_adl.md#5",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "doc:hadoop-common/Metrics.md#40",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "doc:hadoop-common/Metrics.md#42",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/3.3.0/CHANGELOG.3.3.0.md#20",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/2.4.1/CHANGELOG.2.4.1.md#6",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/2.9.0/CHANGELOG.2.9.0.md#40",
+   "grade": 1
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "doc:hadoop-aws/tools/hadoop-aws/index.md#34",
+   "grade": 1
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "doc:hadoop-common/registry/hadoop-registry.md#27",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/3.2.2/CHANGELOG.3.2.2.md#15",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "relnotes:hadoop-common/release/1.1.0/RELEASENOTES.1.1.0.md#14",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/2.0.2-alpha/CHANGELOG.2.0.2-alpha.md#27",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/3.3.0/CHANGELOG.3.3.0.md#89",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/3.0.1/CHANGELOG.3.0.1.md#8",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "doc:hadoop-aws/tools/hadoop-aws/troubleshooting_s3a.md#88",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "relnotes:hadoop-common/release/2.0.2-alpha/RELEASENOTES.2.0.2-alpha.md#9",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/2.6.4/CHANGELOG.2.6.4.md#3",
+   "grade": 1
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/0.23.6/CHANGELOG.0.23.6.md#0",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "changelog:hadoop-common/release/2.8.3/CHANGELOG.2.8.3.md#0",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-mapreduce-client-core/MapReduceTutorial.md#10",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "relnotes:hadoop-common/release/0.20.204.0/RELEASENOTES.0.20.204.0.md#4",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-mapreduce-client-core/MapredAppMasterRest.md#33",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-mapreduce-client-core/MapredAppMasterRest.md#7",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "changelog:hadoop-common/release/0.6.0/CHANGELOG.0.6.0.md#0",
+   "grade": 1
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-common/ClusterSetup.md#12",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-mapreduce-client-core/MapredAppMasterRest.md#9",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "changelog:hadoop-common/release/0.20.0/CHANGELOG.0.20.0.md#12",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-mapreduce-client-hs/HistoryServerRest.md#30",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "changelog:hadoop-common/release/0.23.7/CHANGELOG.0.23.7.md#8",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "relnotes:hadoop-common/release/0.20.2/RELEASENOTES.0.20.2.md#14",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-mapreduce-client-core/MapredAppMasterRest.md#12",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "changelog:hadoop-common/release/2.0.3-alpha/CHANGELOG.2.0.3-alpha.md#13",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-common/filesystem/outputstream.md#9",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-hdfs/HdfsPermissionsGuide.md#20",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "changelog:hadoop-common/release/2.8.2/CHANGELOG.2.8.2.md#8",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "relnotes:hadoop-common/release/0.20.1/RELEASENOTES.0.20.1.md#16",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-aws/tools/hadoop-aws/committers.md#39",
+   "grade": 1
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "changelog:hadoop-common/release/0.17.2/CHANGELOG.0.17.2.md#0",
+   "grade": 1
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-yarn-site/TimelineServer.md#83",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "changelog:hadoop-common/release/0.3.0/CHANGELOG.0.3.0.md#1",
+   "grade": 1
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "relnotes:hadoop-common/release/0.23.0/RELEASENOTES.0.23.0.md#76",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-yarn-site/FairScheduler.md#9",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-mapreduce-client-core/MapredAppMasterRest.md#17",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-mapreduce-client-core/MapReduceTutorial.md#38",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "changelog:hadoop-common/release/2.9.0/CHANGELOG.2.9.0.md#40",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-yarn-site/TimelineServer.md#82",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-mapreduce-client-core/MapReduceTutorial.md#33",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#308",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "changelog:hadoop-common/release/3.0.0-alpha1/CHANGELOG.3.0.0-alpha1.md#222",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "changelog:hadoop-common/release/3.1.4/CHANGELOG.3.1.4.md#22",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "changelog:hadoop-common/release/2.8.0/CHANGELOG.2.8.0.md#65",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#171",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "changelog:hadoop-common/release/2.1.0-beta/CHANGELOG.2.1.0-beta.md#42",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-common/registry/hadoop-registry.md#26",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-mapreduce-client-core/MapredAppMasterRest.md#69",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-yarn-site/TimelineServer.md#87",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "relnotes:hadoop-common/release/2.9.0/RELEASENOTES.2.9.0.md#13",
+   "grade": 1
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-mapreduce-client-hs/HistoryServerRest.md#7",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "changelog:hadoop-common/release/3.0.4/CHANGELOG.3.0.4.md#5",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-yarn-site/WebServicesIntro.md#17",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-aws/tools/hadoop-aws/committer_architecture.md#27",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-yarn-site/WebServicesIntro.md#11",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "changelog:hadoop-common/release/3.1.2/CHANGELOG.3.1.2.md#1",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "changelog:hadoop-common/release/0.4.0/CHANGELOG.0.4.0.md#1",
+   "grade": 1
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#170",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "changelog:hadoop-common/release/0.21.0/CHANGELOG.0.21.0.md#6",
+   "grade": 1
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "changelog:hadoop-common/release/0.14.0/CHANGELOG.0.14.0.md#6",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-common/filesystem/filesystem.md#66",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-mapreduce-client-core/MapReduceTutorial.md#35",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "changelog:hadoop-common/release/0.20.0/CHANGELOG.0.20.0.md#16",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "relnotes:hadoop-common/release/0.21.0/RELEASENOTES.0.21.0.md#132",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#172",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#310",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#168",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "relnotes:hadoop-common/release/0.20.2/RELEASENOTES.0.20.2.md#10",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "changelog:hadoop-common/release/3.2.0/CHANGELOG.3.2.0.md#34",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "changelog:hadoop-common/release/0.20.205.0/CHANGELOG.0.20.205.0.md#2",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "relnotes:hadoop-common/release/0.21.0/RELEASENOTES.0.21.0.md#205",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "relnotes:hadoop-common/release/3.0.0-beta1/RELEASENOTES.3.0.0-beta1.md#13",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "changelog:hadoop-common/release/2.1.0-beta/CHANGELOG.2.1.0-beta.md#38",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "changelog:hadoop-common/release/3.3.2/CHANGELOG.3.3.2.md#0",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-common/filesystem/fsdatainputstream.md#24",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "changelog:hadoop-common/release/3.0.0-alpha1/CHANGELOG.3.0.0-alpha1.md#92",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "relnotes:hadoop-common/release/0.23.1/RELEASENOTES.0.23.1.md#41",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "changelog:hadoop-common/release/2.8.0/CHANGELOG.2.8.0.md#179",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-mapreduce-client-hs/HistoryServerRest.md#8",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-yarn-site/TimelineServer.md#89",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "changelog:hadoop-common/release/3.0.0-alpha1/CHANGELOG.3.0.0-alpha1.md#93",
+   "grade": 1
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-aws/tools/hadoop-aws/committers.md#10",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "changelog:hadoop-common/release/2.0.3-alpha/CHANGELOG.2.0.3-alpha.md#12",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-mapreduce-client-core/MapReduceTutorial.md#47",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-mapreduce-client-core/PluggableShuffleAndPluggableSort.md#1",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "changelog:hadoop-common/release/0.23.5/CHANGELOG.0.23.5.md#4",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "changelog:hadoop-common/release/2.0.2-alpha/CHANGELOG.2.0.2-alpha.md#53",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "changelog:hadoop-common/release/0.23.10/CHANGELOG.0.23.10.md#3",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#166",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-mapreduce-client-hs/HistoryServerRest.md#10",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-mapreduce-client-hs/HistoryServerRest.md#5",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-mapreduce-client-core/MapredAppMasterRest.md#15",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-mapreduce-client-hs/HistoryServerRest.md#69",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#45",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-common/filesystem/multipartuploader.md#7",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "config:mapred-default.xml#yarn.app.mapreduce.client-am.ipc.max-retries-on-timeouts",
+   "grade": 1
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#41",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "config:hdfs-default.xml#dfs.namenode.checkpoint.check.quiet-multiplier",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "config:hdfs-default.xml#dfs.http.client.retry.max.attempts",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "config:mapred-default.xml#mapreduce.job.end-notification.max.retry.interval",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/0.20.205.0/CHANGELOG.0.20.205.0.md#0",
+   "grade": 1
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "config:mapred-default.xml#mapreduce.job.reduce.slowstart.completedmaps",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "config:yarn-default.xml#yarn.client.failover-sleep-max-ms",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "config:core-default.xml#ipc.client.connect.max.retries.on.timeouts",
+   "grade": 2
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "config:core-default.xml#ipc.client.connect.max.retries",
+   "grade": 2
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "changelog:hadoop-common/release/2.6.1/CHANGELOG.2.6.1.md#10",
+   "grade": 1
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "config:hdfs-default.xml#dfs.http.client.retry.policy.spec",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "config:mapred-default.xml#yarn.app.mapreduce.client-am.ipc.max-retries",
+   "grade": 1
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "config:mapred-default.xml#mapreduce.job.reducer.unconditional-preempt.delay.sec",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "config:core-default.xml#ipc.client.connect.retry.interval",
+   "grade": 1
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "config:hdfs-default.xml#dfs.client.retry.policy.spec",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "config:core-default.xml#ha.health-monitor.connect-retry-interval.ms",
+   "grade": 0
+  },
+  {
+   "cause": "Machine down",
+   "passage_id": "doc:hadoop-hdfs/HdfsPermissionsGuide.md#11",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "doc:hadoop-common/filesystem/fsdataoutputstreambuilder.md#10",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "changelog:hadoop-common/release/2.7.0/CHANGELOG.2.7.0.md#35",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "config:yarn-default.xml#yarn.resourcemanager.history-writer.multi-threaded-dispatcher.pool-size",
+   "grade": 0
+  },
+  {
+   "cause": "Network disconnection",
+   "passage_id": "doc:hadoop-hdfs/WebHDFS.md#100",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "config:mapred-default.xml#mapreduce.reduce.shuffle.connect.timeout",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "config:mapred-default.xml#mapreduce.task.spill.files.count.limit",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "config:mapred-default.xml#mapreduce.job.reduce.shuffle.consumer.plugin.class",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "config:mapred-default.xml#mapreduce.job.reduce.slowstart.completedmaps",
+   "grade": 0
+  },
+  {
+   "cause": "Disk full",
+   "passage_id": "doc:hadoop-mapreduce-client-core/MapredAppMasterRest.md#72",
+   "grade": 0
+  }
+ ]
+}

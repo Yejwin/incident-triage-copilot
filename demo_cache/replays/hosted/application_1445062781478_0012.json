@@ -1,0 +1,404 @@
+{
+ "mode": "replayed",
+ "provider": "hosted",
+ "agent_model": "gemini/gemini-3.5-flash-lite",
+ "judge_model": "gemini/gemini-3.5-flash-lite",
+ "prompt_version": "v2",
+ "label": "Machine down",
+ "split": "test",
+ "score": {
+  "top1": 1,
+  "top3": 1,
+  "abstain": 0,
+  "wrong_confident": 0,
+  "n_accepted": 1,
+  "n_rejected": 0
+ },
+ "source": "final test evaluation (docs/results.md, rootcause_test_hosted_v2_final), rebuilt from the on-disk LLM cache with offline clients",
+ "built": "2026-12-08",
+ "session_id": "application_1445062781478_0012",
+ "incident": {
+  "session_id": "application_1445062781478_0012",
+  "n_lines": 3930,
+  "clusters": [
+   {
+    "rank": 1,
+    "template_id": "HT188",
+    "template": "Container complete event for unknown container id <HID>",
+    "count": 1,
+    "score": 3.5835,
+    "lines": [
+     {
+      "line_id": "hadoop/application_1445062781478_0012/container_1445062781478_0012_01_000001#L275",
+      "text": "2015-10-17 15:38:16,720 ERROR [RMCommunicator Allocator] org.apache.hadoop.mapreduce.v2.app.rm.RMContainerAllocator: Container complete event for unknown container id container_1445062781478_0012_01_000012"
+     }
+    ]
+   },
+   {
+    "rank": 2,
+    "template_id": "HT172",
+    "template": "Exception in createBlockOutputStream",
+    "count": 3,
+    "score": 2.1972,
+    "lines": [
+     {
+      "line_id": "hadoop/application_1445062781478_0012/container_1445062781478_0012_01_000001#L1008",
+      "text": "2015-10-17 15:42:57,064 INFO [Thread-54] org.apache.hadoop.hdfs.DFSClient: Exception in createBlockOutputStream"
+     },
+     {
+      "line_id": "hadoop/application_1445062781478_0012/container_1445062781478_0012_01_000001#L2289",
+      "text": "2015-10-17 15:49:57,292 INFO [Thread-125] org.apache.hadoop.hdfs.DFSClient: Exception in createBlockOutputStream"
+     },
+     {
+      "line_id": "hadoop/application_1445062781478_0012/container_1445062781478_0012_01_000014#L101",
+      "text": "2015-10-17 15:48:06,076 INFO [Thread-93] org.apache.hadoop.hdfs.DFSClient: Exception in createBlockOutputStream"
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "template_id": "HT181",
+    "template": "Diagnostics report from <HID>: <*> <*> <*> <*> <*> <*>",
+    "count": 4,
+    "score": 1.7918,
+    "lines": [
+     {
+      "line_id": "hadoop/application_1445062781478_0012/container_1445062781478_0012_01_000001#L2355",
+      "text": "2015-10-17 15:53:02,787 INFO [AsyncDispatcher event handler] org.apache.hadoop.mapreduce.v2.app.job.impl.TaskAttemptImpl: Diagnostics report from attempt_1445062781478_0012_m_000005_0: Container released on a *lost* node"
+     },
+     {
+      "line_id": "hadoop/application_1445062781478_0012/container_1445062781478_0012_01_000001#L2357",
+      "text": "2015-10-17 15:53:02,787 INFO [AsyncDispatcher event handler] org.apache.hadoop.mapreduce.v2.app.job.impl.TaskAttemptImpl: Diagnostics report from attempt_1445062781478_0012_m_000008_0: Container released on a *lost* node"
+     },
+     {
+      "line_id": "hadoop/application_1445062781478_0012/container_1445062781478_0012_01_000001#L2359",
+      "text": "2015-10-17 15:53:02,787 INFO [AsyncDispatcher event handler] org.apache.hadoop.mapreduce.v2.app.job.impl.TaskAttemptImpl: Diagnostics report from attempt_1445062781478_0012_m_000001_0: Container released on a *lost* node"
+     }
+    ]
+   },
+   {
+    "rank": 4,
+    "template_id": "HT182",
+    "template": "Retrying connect to server: <*> Already tried <*> time(s); maxRetries=45",
+    "count": 427,
+    "score": 1.7918,
+    "lines": [
+     {
+      "line_id": "hadoop/application_1445062781478_0012/container_1445062781478_0012_01_000001#L1745",
+      "text": "2015-10-17 15:45:29,587 INFO [ContainerLauncher #1] org.apache.hadoop.ipc.Client: Retrying connect to server: 04DN8IQ.fareast.corp.microsoft.com/10.86.164.9:64484. Already tried 0 time(s); maxRetries=45"
+     },
+     {
+      "line_id": "hadoop/application_1445062781478_0012/container_1445062781478_0012_01_000001#L1836",
+      "text": "2015-10-17 15:45:49,588 INFO [ContainerLauncher #1] org.apache.hadoop.ipc.Client: Retrying connect to server: 04DN8IQ.fareast.corp.microsoft.com/10.86.164.9:64484. Already tried 1 time(s); maxRetries=45"
+     },
+     {
+      "line_id": "hadoop/application_1445062781478_0012/container_1445062781478_0012_01_000001#L1920",
+      "text": "2015-10-17 15:46:01,682 INFO [ContainerLauncher #2] org.apache.hadoop.ipc.Client: Retrying connect to server: 04DN8IQ.fareast.corp.microsoft.com/10.86.164.9:64484. Already tried 0 time(s); maxRetries=45"
+     }
+    ]
+   },
+   {
+    "rank": 5,
+    "template_id": "HT183",
+    "template": "Killing taskAttempt:<HID> because it is running on unusable <*>",
+    "count": 4,
+    "score": 1.7918,
+    "lines": [
+     {
+      "line_id": "hadoop/application_1445062781478_0012/container_1445062781478_0012_01_000001#L2349",
+      "text": "2015-10-17 15:53:02,787 INFO [RMCommunicator Allocator] org.apache.hadoop.mapreduce.v2.app.rm.RMContainerAllocator: Killing taskAttempt:attempt_1445062781478_0012_m_000001_0 because it is running on unusable node:04DN8IQ.fareast.corp.microsoft.com:64484"
+     },
+     {
+      "line_id": "hadoop/application_1445062781478_0012/container_1445062781478_0012_01_000001#L2350",
+      "text": "2015-10-17 15:53:02,787 INFO [RMCommunicator Allocator] org.apache.hadoop.mapreduce.v2.app.rm.RMContainerAllocator: Killing taskAttempt:attempt_1445062781478_0012_m_000003_0 because it is running on unusable node:04DN8IQ.fareast.corp.microsoft.com:64484"
+     },
+     {
+      "line_id": "hadoop/application_1445062781478_0012/container_1445062781478_0012_01_000001#L2351",
+      "text": "2015-10-17 15:53:02,787 INFO [RMCommunicator Allocator] org.apache.hadoop.mapreduce.v2.app.rm.RMContainerAllocator: Killing taskAttempt:attempt_1445062781478_0012_m_000005_0 because it is running on unusable node:04DN8IQ.fareast.corp.microsoft.com:64484"
+     }
+    ]
+   },
+   {
+    "rank": 6,
+    "template_id": "HT184",
+    "template": "Retrying connect to server: <*> Already tried <*> time(s); retry policy is RetryUpToMaximumCountWithFixedSleep(maxRetries=10, sleepTime=1000 MILLISECONDS)",
+    "count": 197,
+    "score": 1.7918,
+    "lines": [
+     {
+      "line_id": "hadoop/application_1445062781478_0012/container_1445062781478_0012_01_000001#L2701",
+      "text": "2015-10-17 16:22:19,729 INFO [ContainerLauncher #1] org.apache.hadoop.ipc.Client: Retrying connect to server: 04DN8IQ.fareast.corp.microsoft.com/10.86.164.9:64484. Already tried 0 time(s); retry policy is RetryUpToMaximumCountWithFixedSleep(maxRetries=10, sleepTime=1000 MILLISECONDS)"
+     },
+     {
+      "line_id": "hadoop/application_1445062781478_0012/container_1445062781478_0012_01_000001#L2703",
+      "text": "2015-10-17 16:22:34,745 INFO [ContainerLauncher #5] org.apache.hadoop.ipc.Client: Retrying connect to server: 04DN8IQ.fareast.corp.microsoft.com/10.86.164.9:64484. Already tried 0 time(s); retry policy is RetryUpToMaximumCountWithFixedSleep(maxRetries=10, sleepTime=1000 MILLISECONDS)"
+     },
+     {
+      "line_id": "hadoop/application_1445062781478_0012/container_1445062781478_0012_01_000001#L2704",
+      "text": "2015-10-17 16:22:36,683 INFO [ContainerLauncher #7] org.apache.hadoop.ipc.Client: Retrying connect to server: 04DN8IQ.fareast.corp.microsoft.com/10.86.164.9:64484. Already tried 0 time(s); retry policy is RetryUpToMaximumCountWithFixedSleep(maxRetries=10, sleepTime=1000 MILLISECONDS)"
+     }
+    ]
+   },
+   {
+    "rank": 7,
+    "template_id": "HT187",
+    "template": "Releasing unassigned and invalid container Container: [ContainerId: <HID>, NodeId: <*> NodeHttpAddress: <HOST>.fareast.corp.microsoft.com:8042, Resource: <memory:1024, vCores:1>, Priority: 20, Token: Token { kind: ContainerToken, service: <IP> }, ]. RM may have assignment issues",
+    "count": 1,
+    "score": 1.7918,
+    "lines": [
+     {
+      "line_id": "hadoop/application_1445062781478_0012/container_1445062781478_0012_01_000001#L253",
+      "text": "2015-10-17 15:38:15,642 INFO [RMCommunicator Allocator] org.apache.hadoop.mapreduce.v2.app.rm.RMContainerAllocator: Releasing unassigned and invalid container Container: [ContainerId: container_1445062781478_0012_01_000012, NodeId: MININT-75DGDAM1.fareast.corp.microsoft.com:51951, NodeHttpAddress: M"
+     }
+    ]
+   },
+   {
+    "rank": 8,
+    "template_id": "HT239",
+    "template": "Before Scheduling: <*> <*> <*> <*> AssignedReds:0 <*> CompletedReds:0 ContAlloc:11 ContRel:1 <*> <*>",
+    "count": 1,
+    "score": 1.7918,
+    "lines": [
+     {
+      "line_id": "hadoop/application_1445062781478_0012/container_1445062781478_0012_01_000001#L909",
+      "text": "2015-10-17 15:42:36,516 INFO [RMCommunicator Allocator] org.apache.hadoop.mapreduce.v2.app.rm.RMContainerAllocator: Before Scheduling: PendingReds:1 ScheduledMaps:1 ScheduledReds:0 AssignedMaps:10 AssignedReds:0 CompletedMaps:1 CompletedReds:0 ContAlloc:11 ContRel:1 HostLocal:0 RackLocal:10"
+     }
+    ]
+   },
+   {
+    "rank": 9,
+    "template_id": "HT313",
+    "template": "After Scheduling: PendingReds:0 ScheduledMaps:0 ScheduledReds:0 AssignedMaps:0 <*> CompletedMaps:10 <*> <*> <*> <*> <*>",
+    "count": 1,
+    "score": 1.7918,
+    "lines": [
+     {
+      "line_id": "hadoop/application_1445062781478_0012/container_1445062781478_0012_01_000001#L2360",
+      "text": "2015-10-17 15:53:02,787 INFO [RMCommunicator Allocator] org.apache.hadoop.mapreduce.v2.app.rm.RMContainerAllocator: After Scheduling: PendingReds:0 ScheduledMaps:0 ScheduledReds:0 AssignedMaps:0 AssignedReds:0 CompletedMaps:10 CompletedReds:1 ContAlloc:18 ContRel:1 HostLocal:6 RackLocal:10"
+     }
+    ]
+   },
+   {
+    "rank": 10,
+    "template_id": "HU8e91527a1e",
+    "template": "After Scheduling: PendingReds:0 ScheduledMaps:0 ScheduledReds:0 AssignedMaps:4 AssignedReds:0 CompletedMaps:10 CompletedReds:1 ContAlloc:18 ContRel:1 HostLocal:6 RackLocal:10",
+    "count": 1,
+    "score": 1.7918,
+    "lines": [
+     {
+      "line_id": "hadoop/application_1445062781478_0012/container_1445062781478_0012_01_000001#L2280",
+      "text": "2015-10-17 15:49:37,197 INFO [RMCommunicator Allocator] org.apache.hadoop.mapreduce.v2.app.rm.RMContainerAllocator: After Scheduling: PendingReds:0 ScheduledMaps:0 ScheduledReds:0 AssignedMaps:4 AssignedReds:0 CompletedMaps:10 CompletedReds:1 ContAlloc:18 ContRel:1 HostLocal:6 RackLocal:10"
+     }
+    ]
+   }
+  ],
+  "passages": [
+   {
+    "passage_id": "doc:hadoop-yarn-site/TimelineServer.md#85",
+    "title": "The YARN Timeline Server",
+    "section": "<a name=\"GENERIC_DATA_REST_APIS\"></a> Generic Data REST APIs > <a name=\"REST_API_CONTAINER_LIST\"></a>Container List > Response Examples: > JSON response",
+    "text": "          \"diagnosticsInfo\": \"Container killed by the ApplicationMaster.\\nContainer killed on request. Exit code is 143\\nContainer exited with a non-zero exit code 143\\n\",\n          \"logUrl\": \"http://0.0.0.0:8188/applicationhistory/logs/localhost:9105/container_1430424020775_0001_01_000002/container_1430424020775_0001_01_000002/zshen\",\n          \"containerExitStatus\": -105,\n          \"containerState\": \"COMPLETE\",\n          \"nodeHttpAddress\": \"http://localhost:8042\"\n        },\n        {\n          \"containerId\": \"container_1430424020775_0001_01_000001\",\n          \"allocatedMB\": 2048,\n          \"allocatedVCores\": 1,\n          \"assignedNodeId\": \"localhost:9105\",\n          \"priority\": 0,\n        ",
+    "source_path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-site/src/site/markdown/TimelineServer.md"
+   },
+   {
+    "passage_id": "doc:hadoop-yarn-site/TimelineServer.md#84",
+    "title": "The YARN Timeline Server",
+    "section": "<a name=\"GENERIC_DATA_REST_APIS\"></a> Generic Data REST APIs > <a name=\"REST_API_CONTAINER_LIST\"></a>Container List > Response Examples: > JSON response",
+    "text": "          \"logUrl\": \"http://0.0.0.0:8188/applicationhistory/logs/localhost:9105/container_1430424020775_0001_01_000003/container_1430424020775_0001_01_000003/zshen\",\n          \"containerExitStatus\": -105,\n          \"containerState\": \"COMPLETE\",\n          \"nodeHttpAddress\": \"http://localhost:8042\"\n        },\n        {\n          \"containerId\": \"container_1430424020775_0001_01_000004\",\n          \"allocatedMB\": 1024,\n          \"allocatedVCores\": 1,\n          \"assignedNodeId\": \"localhost:9105\",\n          \"priority\": 20,\n          \"startedTime\": 1430424060315,\n          \"finishedTime\": 1430424068291,\n          \"elapsedTime\": 7976,\n          \"diagnosticsInfo\": \"Container killed by the ApplicationMa",
+    "source_path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-site/src/site/markdown/TimelineServer.md"
+   },
+   {
+    "passage_id": "doc:hadoop-yarn-site/TimelineServer.md#82",
+    "title": "The YARN Timeline Server",
+    "section": "<a name=\"GENERIC_DATA_REST_APIS\"></a> Generic Data REST APIs > <a name=\"REST_API_CONTAINER_LIST\"></a>Container List > Response Examples: > JSON response",
+    "text": "{\n      \"container\": [\n        {\n          \"containerId\": \"container_1430424020775_0001_01_000007\",\n          \"allocatedMB\": 1024,\n          \"allocatedVCores\": 1,\n          \"assignedNodeId\": \"localhost:9105\",\n          \"priority\": 10,\n          \"startedTime\": 1430424068296,\n          \"finishedTime\": 1430424073006,\n          \"elapsedTime\": 4710,\n          \"diagnosticsInfo\": \"Container killed by the ApplicationMaster.\\nContainer killed on request. Exit code is 143\\nContainer exited with a non-zero exit code 143\\n\",\n          \"logUrl\": \"http://0.0.0.0:8188/applicationhistory/logs/localhost:9105/container_1430424020775_0001_01_000007/container_1430424020775_0001_01_000007/zshen\",\n          \"cont",
+    "source_path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-site/src/site/markdown/TimelineServer.md"
+   },
+   {
+    "passage_id": "doc:hadoop-yarn-site/TimelineServer.md#87",
+    "title": "The YARN Timeline Server",
+    "section": "<a name=\"GENERIC_DATA_REST_APIS\"></a> Generic Data REST APIs > <a name=\"REST_API_CONTAINER_LIST\"></a>Container List > Response Examples: > XML response",
+    "text": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n    <containers>\n      <container>\n        <containerId>container_1430424020775_0001_01_000007</containerId>\n        <allocatedMB>1024</allocatedMB>\n        <allocatedVCores>1</allocatedVCores>\n        <assignedNodeId>localhost:9105</assignedNodeId>\n        <priority>10</priority>\n        <startedTime>1430424068296</startedTime>\n        <finishedTime>1430424073006</finishedTime>\n        <elapsedTime>4710</elapsedTime>\n        <diagnosticsInfo>Container killed by the ApplicationMaster.\n          Container killed on request. Exit code is 143\n          Container exited with a non-zero exit code 143\n        </diagnosticsInfo>\n        <logUr",
+    "source_path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-site/src/site/markdown/TimelineServer.md"
+   },
+   {
+    "passage_id": "doc:hadoop-yarn-site/TimelineServer.md#90",
+    "title": "The YARN Timeline Server",
+    "section": "<a name=\"GENERIC_DATA_REST_APIS\"></a> Generic Data REST APIs > <a name=\"REST_API_CONTAINER_LIST\"></a>Container List > Response Examples: > XML response",
+    "text": "        <diagnosticsInfo>Container killed by the ApplicationMaster.\n          Container killed on request. Exit code is 143\n          Container exited with a non-zero exit code 143\n        </diagnosticsInfo>\n        <logUrl>http://0.0.0.0:8188/applicationhistory/logs/localhost:9105/container_1430424020775_0001_01_000004/container_1430424020775_0001_01_000004/zshen</logUrl>\n        <containerExitStatus>-105</containerExitStatus>\n        <containerState>COMPLETE</containerState>\n        <nodeHttpAddress>http://localhost:8042</nodeHttpAddress>\n      </container>\n      <container>\n        <containerId>container_1430424020775_0001_01_000002</containerId>\n        <allocatedMB>1024</allocatedMB>\n  ",
+    "source_path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-site/src/site/markdown/TimelineServer.md"
+   }
+  ],
+  "query": "Container complete event for unknown container id\nException in createBlockOutputStream\nDiagnostics report from :\nRetrying connect to server: Already tried time(s); maxRetries=45\nKilling taskAttempt: because it is running on unusable"
+ },
+ "hypotheses": {
+  "insufficient_evidence": false,
+  "hypotheses": [
+   {
+    "rank": 1,
+    "cause_category": "machine_down",
+    "claim": "Task attempts were killed because they were running on a node that became lost and unusable.",
+    "evidence": [
+     {
+      "line_id": "hadoop/application_1445062781478_0012/container_1445062781478_0012_01_000001#L2355",
+      "quote": "Container released on a *lost* node"
+     },
+     {
+      "line_id": "hadoop/application_1445062781478_0012/container_1445062781478_0012_01_000001#L2349",
+      "quote": "Killing taskAttempt:attempt_1445062781478_0012_m_000001_0 because it is running on unusable node:04DN8IQ.fareast.corp.microsoft.com:64484"
+     }
+    ],
+    "passage_ids": [],
+    "fix": "",
+    "fix_passage_id": "",
+    "fix_quote": "",
+    "confidence": "high"
+   }
+  ]
+ },
+ "report": {
+  "session_id": "application_1445062781478_0012",
+  "insufficient_evidence": false,
+  "accepted": [
+   {
+    "hypothesis": {
+     "rank": 1,
+     "cause_category": "machine_down",
+     "claim": "Task attempts were killed because they were running on a node that became lost and unusable.",
+     "evidence": [
+      {
+       "line_id": "hadoop/application_1445062781478_0012/container_1445062781478_0012_01_000001#L2355",
+       "quote": "Container released on a *lost* node"
+      },
+      {
+       "line_id": "hadoop/application_1445062781478_0012/container_1445062781478_0012_01_000001#L2349",
+       "quote": "Killing taskAttempt:attempt_1445062781478_0012_m_000001_0 because it is running on unusable node:04DN8IQ.fareast.corp.microsoft.com:64484"
+      }
+     ],
+     "passage_ids": [],
+     "fix": "",
+     "fix_passage_id": "",
+     "fix_quote": "",
+     "confidence": "high"
+    },
+    "verifier": {
+     "fix_removed": false,
+     "layer1_failed": [],
+     "layer2": {
+      "reason": "The cited log lines explicitly state that task attempts were killed because containers were released on a 'lost' node and running on an 'unusable node', directly matching the claim. There is no suggested fix.",
+      "verdict": "supported",
+      "fix_applies": "no_fix"
+     },
+     "reasons": [],
+     "warnings": []
+    },
+    "final_rank": 1
+   }
+  ],
+  "rejected": []
+ },
+ "steps": [
+  {
+   "node": "parse",
+   "seconds": 0.007,
+   "llm_calls": 0,
+   "cached_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_latency_s": 0
+  },
+  {
+   "node": "retrieve",
+   "seconds": 4.108,
+   "llm_calls": 0,
+   "cached_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_latency_s": 0
+  },
+  {
+   "node": "hypothesize",
+   "seconds": 0.039,
+   "llm_calls": 1,
+   "cached_calls": 1,
+   "input_tokens": 5954,
+   "output_tokens": 355,
+   "llm_latency_s": 13.741
+  },
+  {
+   "node": "verify",
+   "seconds": 0.031,
+   "llm_calls": 1,
+   "cached_calls": 1,
+   "input_tokens": 529,
+   "output_tokens": 72,
+   "llm_latency_s": 8.716
+  },
+  {
+   "node": "report",
+   "seconds": 0.0,
+   "llm_calls": 0,
+   "cached_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_latency_s": 0
+  }
+ ],
+ "single_agent": {
+  "report": {
+   "session_id": "application_1445062781478_0012",
+   "insufficient_evidence": false,
+   "accepted": [
+    {
+     "hypothesis": {
+      "rank": 1,
+      "cause_category": "machine_down",
+      "claim": "Task attempts were killed because they were running on a node that became lost and unusable.",
+      "evidence": [
+       {
+        "line_id": "hadoop/application_1445062781478_0012/container_1445062781478_0012_01_000001#L2355",
+        "quote": "Container released on a *lost* node"
+       },
+       {
+        "line_id": "hadoop/application_1445062781478_0012/container_1445062781478_0012_01_000001#L2349",
+        "quote": "Killing taskAttempt:attempt_1445062781478_0012_m_000001_0 because it is running on unusable node:04DN8IQ.fareast.corp.microsoft.com:64484"
+       }
+      ],
+      "passage_ids": [],
+      "fix": "",
+      "fix_passage_id": "",
+      "fix_quote": "",
+      "confidence": "high"
+     },
+     "verifier": null,
+     "final_rank": 1
+    }
+   ],
+   "rejected": []
+  },
+  "steps": [
+   {
+    "node": "parse+retrieve",
+    "seconds": 4.119,
+    "llm_calls": 0,
+    "cached_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "llm_latency_s": 0
+   },
+   {
+    "node": "single_llm",
+    "seconds": 0.002,
+    "llm_calls": 1,
+    "cached_calls": 1,
+    "input_tokens": 5954,
+    "output_tokens": 355,
+    "llm_latency_s": 13.741
+   }
+  ]
+ },
+ "notices": [
+  "Log lines: Loghub Hadoop dataset (https://github.com/logpai/loghub), free for research or academic work. Cite: J. Zhu, S. He, P. He, J. Liu, M. R. Lyu. Loghub: A Large Collection of System Log Datasets for AI-driven Log Analytics. ISSRE 2023. Full notice: demo_cache/LOGHUB_LICENSE.txt.",
+  "Passages: Apache Hadoop documentation, Apache License 2.0 (https://github.com/apache/hadoop, commit 84f6d39); source path shown on each passage."
+ ]
+}

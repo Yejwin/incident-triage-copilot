@@ -1,0 +1,41 @@
+{
+ "note": "Four held-out test jobs, chosen by hand to show different outcomes, including a failure. They are not representative of overall accuracy: see the Evaluation tab for the scores on all 28 failed test jobs.",
+ "samples": [
+  {
+   "session_id": "application_1445144423722_0022",
+   "label": "Network disconnection",
+   "description": "correct with both models; the local model's run has 1 rejected hypothesis",
+   "providers": [
+    "local",
+    "hosted"
+   ]
+  },
+  {
+   "session_id": "application_1445182159119_0003",
+   "label": "Disk full",
+   "description": "correct with both models; the local model's run has 2 rejected hypotheses",
+   "providers": [
+    "local",
+    "hosted"
+   ]
+  },
+  {
+   "session_id": "application_1445094324383_0003",
+   "label": "Machine down",
+   "description": "correct with both models",
+   "providers": [
+    "local",
+    "hosted"
+   ]
+  },
+  {
+   "session_id": "application_1445062781478_0012",
+   "label": "Machine down",
+   "description": "FAILURE CASE with the local model (reads it as a network fault, the most common test error); Gemini is correct",
+   "providers": [
+    "local",
+    "hosted"
+   ]
+  }
+ ]
+}

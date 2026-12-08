@@ -1,0 +1,493 @@
+{
+ "models": {
+  "local": "ollama/qwen3:4b",
+  "hosted": "gemini/gemini-3.5-flash-lite"
+ },
+ "seed": 7,
+ "grades": {
+  "local": [
+   {
+    "cause": "Disk full",
+    "passage_id": "changelog:hadoop-common/release/0.23.5/CHANGELOG.0.23.5.md#4",
+    "grade": 0,
+    "reason": "The passage lists bug fixes for Hadoop 0.23.5 that are unrelated to disk space issues (e.g., OOM, scheduler configuration, event handling) and contains no information about disk full failures or disk space constraints."
+   },
+   {
+    "cause": "Disk full",
+    "passage_id": "doc:hadoop-mapreduce-client-hs/HistoryServerRest.md#10",
+    "grade": 1,
+    "reason": "The passage describes the `diagnostics` field in the MapReduce History Server REST API, which could contain failure messages (including disk full), but it does not explain the specific symptom of disk full failures or provide any settings or fixes for disk space issues. It is useful background for diagnosing job failures via the History Server, but would not by itself diagnose or fix the disk full problem."
+   },
+   {
+    "cause": "Disk full",
+    "passage_id": "relnotes:hadoop-common/release/0.23.1/RELEASENOTES.0.23.1.md#41",
+    "grade": 0,
+    "reason": "The passage describes a fix for counting failed maps in reduce ramp up (MAPREDUCE-3490), which is unrelated to disk space issues. It provides no information about disk full symptoms, HDFS storage configuration, or fixes for disk space exhaustion."
+   },
+   {
+    "cause": "Disk full",
+    "passage_id": "changelog:hadoop-common/release/0.3.0/CHANGELOG.0.3.0.md#1",
+    "grade": 0,
+    "reason": "The passage is from Hadoop 0.3.0 (2006), which is extremely outdated for modern Hadoop operations. While it mentions HADOOP-163 (datanode write failures), it does not specify disk full as the cause, lacks symptom details for modern failures, and provides no actionable fixes for current disk space issues in MapReduce jobs. Engineers would need contemporary tools like `hdfs dfsadmin -report` or disk monitoring, not historical changelogs from 2006."
+   },
+   {
+    "cause": "Disk full",
+    "passage_id": "doc:hadoop-mapreduce-client-core/MapredAppMasterRest.md#72",
+    "grade": 0,
+    "reason": "The passage describes timestamps for shuffle and merge phases but contains no information about disk space, disk usage, or disk full failures. It does not explain symptoms of disk full, provide exception messages, or suggest fixes for this failure mode."
+   },
+   {
+    "cause": "Disk full",
+    "passage_id": "changelog:hadoop-common/release/0.6.0/CHANGELOG.0.6.0.md#0",
+    "grade": 2,
+    "reason": "The passage explicitly mentions the exception text \"IOException: No space left on device\" which is the direct symptom of a disk full failure, making it directly relevant for diagnosing the failure mode."
+   },
+   {
+    "cause": "Disk full",
+    "passage_id": "changelog:hadoop-common/release/2.0.2-alpha/CHANGELOG.2.0.2-alpha.md#53",
+    "grade": 0,
+    "reason": "The passage lists bug fixes unrelated to disk space issues (e.g., HDFS block management, job diagnostics, environment setup), with no mention of disk full failures or their resolution in MapReduce. This passage would not help diagnose or fix a disk full failure."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "changelog:hadoop-common/release/3.0.1/CHANGELOG.3.0.1.md#10",
+    "grade": 1,
+    "reason": "The passage mentions YARN-7790 (handling node failures) which relates to machine down events, but it does not describe the symptom of the failure (e.g., exception text) or provide actionable fixes for diagnosing/repairing the current issue. The engineer would need additional context (like logs) to apply this knowledge."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "doc:hadoop-mapreduce-client-core/MapredCommands.md#6",
+    "grade": 1,
+    "reason": "The passage includes the `-list-blacklisted-trackers` command which can help identify if task trackers are blacklisted (a potential symptom of machine down), but it does not explain the failure mode, provide the symptom (exception text), or offer a fix for the machine down issue. The engineer would need additional context to connect blacklisted trackers to machine down failures and to take corrective action."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "doc:hadoop-common/filesystem/introduction.md#6",
+    "grade": 2,
+    "reason": "The passage explicitly describes the exception pattern (IOException with host/port details) that occurs during network failures like machine downtime, directly enabling diagnosis of the failure symptom."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "changelog:hadoop-common/release/2.1.0-beta/CHANGELOG.2.1.0-beta.md#2",
+    "grade": 0,
+    "reason": "The passage lists bug fixes for Windows-specific issues, test cases, and YARN/HDFS components that do not address machine down failures (node failure), exception messages, or recovery settings for such failures. No relevant information exists here for diagnosing or fixing MapReduce job failures caused by a machine going down."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "config:core-default.xml#ipc.client.connect.max.retries.on.timeouts",
+    "grade": 2,
+    "reason": "The passage directly explains a configuration parameter (`ipc.client.connect.max.retries.on.timeouts`) that controls retry behavior for socket timeouts\u2014a key symptom of machine down failures in Hadoop. This setting is critical for diagnosing why a job fails when a machine is unavailable and provides a concrete fix (adjusting the retry count) to handle transient machine outages."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "doc:hadoop-common/filesystem/introduction.md#9",
+    "grade": 0,
+    "reason": "The passage describes general expectations for Hadoop-compatible FileSystems and does not address the specific failure mode of a machine going down (node failure) in MapReduce jobs. It lacks symptoms, exceptions, or fixes for this scenario, which would typically be handled by YARN or cluster monitoring tools rather than FileSystem design principles."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "changelog:hadoop-common/release/2.7.1/CHANGELOG.2.7.1.md#4",
+    "grade": 0,
+    "reason": "The passage lists specific bug fixes for Hadoop 2.7.1 that are unrelated to machine (node) failures and does not describe the symptom or fix for a machine going down."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "changelog:hadoop-common/release/3.0.0-alpha1/CHANGELOG.3.0.0-alpha1.md#149",
+    "grade": 0,
+    "reason": "The passage lists specific bug fixes for Hadoop components (e.g., YARN container cleanup, HDFS quotas) but does not address machine down failures, node failures, or recovery mechanisms for physical hardware issues. It provides no diagnostic clues or fixes for the 'machine down' failure mode."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "doc:hadoop-aws/tools/hadoop-aws/troubleshooting_s3a.md#18",
+    "grade": 0,
+    "reason": "The passage describes a specific S3 upload timeout error (400 Bad Request with RequestTimeout) caused by AWS SDK regression, not a machine (node) going down in Hadoop. This error relates to network timeouts with S3 storage, not cluster node failures, so it provides no insight into diagnosing or fixing 'machine down' failures."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "changelog:hadoop-common/release/0.20.205.0/CHANGELOG.0.20.205.0.md#0",
+    "grade": 2,
+    "reason": "The passage directly describes symptoms (pipeline close hangs and socket leaks) that occur when a DataNode is unresponsive (a machine down), which are critical for diagnosing MapReduce job failures in Hadoop 0.20 due to DataNode failures. This provides concrete failure symptoms relevant to the specific failure mode."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "changelog:hadoop-common/release/3.0.0-beta1/CHANGELOG.3.0.0-beta1.md#4",
+    "grade": 0,
+    "reason": "The passage lists bug fixes unrelated to machine downtime (e.g., NodeManager startup failures due to version mismatch), which is a distinct failure mode from a physical machine being offline. It does not describe symptoms of machine downtime, exceptions, or fixes for job failures caused by that scenario."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "relnotes:hadoop-common/release/0.17.2/RELEASENOTES.0.17.2.md#2",
+    "grade": 0,
+    "reason": "The passage addresses spurious logging of a connection reset error in DataNode logs (a network-level symptom), but does not explain the root cause of a machine going down (hardware/network failure), nor provide a fix for the machine failure itself. It is unrelated to diagnosing or fixing the actual machine-down failure mode."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "changelog:hadoop-common/release/0.3.0/CHANGELOG.0.3.0.md#2",
+    "grade": 1,
+    "reason": "The passage mentions HADOOP-265 (Abort tasktracker if it can not write to its local directories), which could be a symptom of a machine going down (e.g., disk unavailability), but it is from an outdated Hadoop version (0.3.0) and does not directly explain the failure mode, symptom, or provide a modern fix for current Hadoop MapReduce job failures caused by machine down events."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "changelog:hadoop-common/release/3.1.4/CHANGELOG.3.1.4.md#16",
+    "grade": 0,
+    "reason": "The passage lists bug fixes for specific components (e.g., DataNode startup issues, ResourceManager thread crashes) but does not describe the symptom of a machine going down (e.g., node failure detection, connection errors), nor provide settings or fixes for this failure mode. It is unrelated to diagnosing or fixing failures caused by physical machine downtime."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "changelog:hadoop-common/release/2.8.0/CHANGELOG.2.8.0.md#147",
+    "grade": 2,
+    "reason": "The passage directly addresses MAPREDUCE-6513, which describes a critical failure mode where a MapReduce job hangs forever when a node manager (running on a machine) becomes unstable\u2014exactly matching the symptom of a job failure caused by a machine down. This provides specific diagnostic context and a known failure scenario for the issue."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "changelog:hadoop-common/release/0.20.204.0/CHANGELOG.0.20.204.0.md#4",
+    "grade": 0,
+    "reason": "The passage lists bug fixes for specific issues (e.g., input splits, web UI, test failures) but does not address machine down failures (node failures), which are handled by Hadoop's fault tolerance mechanisms and node monitoring. The passage provides no symptom, exception text, or fix for this failure mode."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "changelog:hadoop-common/release/2.10.0/CHANGELOG.2.10.0.md#6",
+    "grade": 0,
+    "reason": "The passage lists bug fixes unrelated to machine down failures (node failures), with no mention of symptoms like exceptions for node failures or direct fixes for this scenario. While YARN-4227 addresses expired containers from removed nodes (which *could* occur after a machine goes down), the passage does not explain the failure mode itself or provide actionable diagnosis/fix steps for the specific 'machine down' cause."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "changelog:hadoop-common/release/2.1.1-beta/CHANGELOG.2.1.1-beta.md#9",
+    "grade": 0,
+    "reason": "The passage lists bug fixes for specific issues (e.g., race conditions, ACL verification, checkpoint failures) but does not address the failure mode of a machine going down (node failure). None of the listed bugs relate to node downtime detection, recovery, or handling of offline machines, so the passage provides no direct insight for diagnosing or fixing this scenario."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "changelog:hadoop-common/release/2.10.0/CHANGELOG.2.10.0.md#31",
+    "grade": 2,
+    "reason": "The passage includes HDFS-14048, which explicitly describes a failure mode where a DataNode restart (a machine down event) causes an exception in DFSOutputStream close, directly explaining the symptom and root cause for MapReduce job failures due to machine down."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "config:mapred-default.xml#yarn.app.mapreduce.client-am.ipc.max-retries-on-timeouts",
+    "grade": 2,
+    "reason": "This configuration directly addresses the failure mode of a machine going down by controlling how many retries the client makes when the Application Master (which may be on a down machine) is unreachable due to socket timeouts. Adjusting this setting (e.g., increasing retries) is a specific fix for transient machine outages causing MapReduce job failures."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "changelog:hadoop-common/release/0.2.0/CHANGELOG.0.2.0.md#2",
+    "grade": 0,
+    "reason": "The passage is from Hadoop 0.2.0 (2006), an obsolete version that does not apply to modern Hadoop MapReduce jobs (which use current versions like 2.x or 3.x). The failure mode 'machine down' in contemporary Hadoop clusters is handled by different mechanisms (e.g., YARN, node failure detection), making this historical changelog irrelevant for diagnosis or fixes."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "changelog:hadoop-common/release/3.0.0-alpha1/CHANGELOG.3.0.0-alpha1.md#75",
+    "grade": 0,
+    "reason": "The passage lists bug fixes for specific issues (e.g., disk space problems, test failures) but does not address machine down failures (node unavailability), which is a distinct failure mode requiring heartbeats, node manager restarts, or cluster recovery mechanisms. The changelog provides no diagnostic symptoms or fixes for this scenario."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "changelog:hadoop-common/release/2.8.0/CHANGELOG.2.8.0.md#137",
+    "grade": 1,
+    "reason": "The passage lists YARN-4740 as a bug fix for an issue where the Application Master (AM) may not receive container completion messages upon restart, which could be a consequence of a machine down event. However, it does not explain the symptom of a machine down failure (e.g., specific exception text) or provide a direct fix for the machine down issue itself. It offers useful background about a related failure mechanism (AM restart) but would not by itself diagnose or fix the root cause of the machine down failure."
+   },
+   {
+    "cause": "Network disconnection",
+    "passage_id": "changelog:hadoop-common/release/2.7.0/CHANGELOG.2.7.0.md#37",
+    "grade": 2,
+    "reason": "The passage directly describes a network-related failure mode (heartbeat timeout due to connection issues with Standby NN) that can cause MapReduce job failures, and provides a specific fix (YARN-7704 bug fix in Hadoop 2.7.0) addressing this network disconnection symptom."
+   },
+   {
+    "cause": "Network disconnection",
+    "passage_id": "changelog:hadoop-common/release/2.9.0/CHANGELOG.2.9.0.md#40",
+    "grade": 1,
+    "reason": "The passage mentions a bug fix for network exceptions in failover (HADOOP-14116) but does not describe the symptom of network disconnection failures in MapReduce jobs, nor provide actionable settings or fixes for this specific failure mode. It is a background note on a related mechanism but would not by itself help diagnose or fix the issue."
+   },
+   {
+    "cause": "Network disconnection",
+    "passage_id": "changelog:hadoop-common/release/0.17.2/CHANGELOG.0.17.2.md#1",
+    "grade": 2,
+    "reason": "The passage directly addresses network disconnection by explicitly mentioning the \"Connection reset by peer\" error (a classic symptom of network disconnection) in the context of DataXceiver logs and the fix for HADOOP-3678, which avoids spurious errors in DataNode logs. This would help an engineer diagnose the failure and apply the fix."
+   },
+   {
+    "cause": "Network disconnection",
+    "passage_id": "changelog:hadoop-common/release/0.20.203.0/CHANGELOG.0.20.203.0.md#1",
+    "grade": 2,
+    "reason": "The passage explicitly mentions the symptom of `java.net.SocketTimeoutException: 60000 millis timeout` in Hadoop IPC, which directly indicates network communication failures (including disconnections) and would help an engineer diagnose the failure by identifying this exception in logs."
+   },
+   {
+    "cause": "Network disconnection",
+    "passage_id": "changelog:hadoop-common/release/2.7.3/CHANGELOG.2.7.3.md#2",
+    "grade": 1,
+    "reason": "The passage mentions YARN-4288 (related to NodeManager connection exceptions during Resource Manager failover), but it does not explain the symptom of network disconnection in MapReduce failures or provide actionable diagnostic steps or fixes. It is a related component but would not by itself help diagnose or fix the issue."
+   },
+   {
+    "cause": "Network disconnection",
+    "passage_id": "relnotes:hadoop-common/release/0.17.2/RELEASENOTES.0.17.2.md#2",
+    "grade": 2,
+    "reason": "The passage explicitly describes the symptom of network disconnection in Hadoop (the 'Connection reset by peer' exception) that appears in DataNode logs during DFS client operations\u2014a direct indicator of network issues that could cause MapReduce job failures. This provides immediate diagnostic context for the failure mode."
+   },
+   {
+    "cause": "Network disconnection",
+    "passage_id": "doc:hadoop-common/Metrics.md#40",
+    "grade": 1,
+    "reason": "The passage lists metrics related to network communication (e.g., packet acknowledgments) that could indicate network issues, but it does not explain the symptom of network disconnection (e.g., specific exception messages) or provide a fix for it."
+   },
+   {
+    "cause": "Network disconnection",
+    "passage_id": "doc:hadoop-aws/tools/hadoop-aws/troubleshooting_s3a.md#88",
+    "grade": 2,
+    "reason": "The passage explicitly identifies `NoRouteToHostException` (a classic symptom of network disconnections) as an unrecoverable failure that bypasses retries, directly explaining how network disconnections cause immediate job failure in S3A clients without retrying. This helps diagnose the root cause and clarifies why retry configurations won't fix it."
+   },
+   {
+    "cause": "Network disconnection",
+    "passage_id": "changelog:hadoop-common/release/0.23.5/CHANGELOG.0.23.5.md#8",
+    "grade": 2,
+    "reason": "The passage explicitly describes MAPREDUCE-4797, which details a failure mode where the LocalContainerAllocator loops forever trying to contact the Resource Manager\u2014a direct symptom of network disconnection (RM unreachable) that would help diagnose and fix such MapReduce job failures in Hadoop 0.23.5."
+   },
+   {
+    "cause": "Network disconnection",
+    "passage_id": "doc:hadoop-aws/tools/hadoop-aws/index.md#34",
+    "grade": 2,
+    "reason": "The passage directly explains the exception symptoms (e.g., `UnknownHostException`, `NoRouteToHostException`) that indicate network disconnections in AWS S3, which are explicitly stated as unrecoverable, helping the engineer diagnose the failure mode and understand that the job will not recover without addressing the network issue. Grade: 2"
+   }
+  ],
+  "hosted": [
+   {
+    "cause": "Disk full",
+    "passage_id": "changelog:hadoop-common/release/0.23.5/CHANGELOG.0.23.5.md#4",
+    "grade": 0,
+    "reason": "The passage only contains a changelog list of unrelated bug fixes, such as scheduling issues and out-of-memory errors, and does not mention disk full errors or how to fix them."
+   },
+   {
+    "cause": "Disk full",
+    "passage_id": "doc:hadoop-mapreduce-client-hs/HistoryServerRest.md#10",
+    "grade": 1,
+    "reason": "The passage documents the History Server REST API job object fields, including a diagnostics field that could potentially display a disk full error message, but it provides no direct explanation, symptoms, or fixes for a disk full failure."
+   },
+   {
+    "cause": "Disk full",
+    "passage_id": "relnotes:hadoop-common/release/0.23.1/RELEASENOTES.0.23.1.md#41",
+    "grade": 0,
+    "reason": "The release note discusses a scheduling fix for failed maps and reduce ramp-up, which has no relationship to disk full issues."
+   },
+   {
+    "cause": "Disk full",
+    "passage_id": "changelog:hadoop-common/release/0.3.0/CHANGELOG.0.3.0.md#1",
+    "grade": 0,
+    "reason": "The passage is just a changelog list of old bug fixes and does not contain information about diagnosing or fixing a 'Disk full' MapReduce job failure."
+   },
+   {
+    "cause": "Disk full",
+    "passage_id": "doc:hadoop-mapreduce-client-core/MapredAppMasterRest.md#72",
+    "grade": 0,
+    "reason": "The passage describes REST API elements for task attempts like shuffle and merge times, which do not mention disk space, disk full errors, or how to resolve them."
+   },
+   {
+    "cause": "Disk full",
+    "passage_id": "changelog:hadoop-common/release/0.6.0/CHANGELOG.0.6.0.md#0",
+    "grade": 1,
+    "reason": "The passage mentions a bug fix for 'IOException: No space left on device', which is directly related to disk full issues, but it is just a high-level changelog entry from 2006 without actionable diagnosis or configuration steps."
+   },
+   {
+    "cause": "Disk full",
+    "passage_id": "changelog:hadoop-common/release/2.0.2-alpha/CHANGELOG.2.0.2-alpha.md#53",
+    "grade": 0,
+    "reason": "The passage is a release changelog listing various unrelated bug fixes and does not contain information about disk full errors, their symptoms, or fixes."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "changelog:hadoop-common/release/3.0.1/CHANGELOG.3.0.1.md#10",
+    "grade": 1,
+    "reason": "The passage lists YARN-7790, which improves the Capacity Scheduler Async Scheduling to handle node failures, but it only mentions a bug fix in a changelog and does not provide troubleshooting steps or configuration details for diagnosing a machine down issue."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "doc:hadoop-mapreduce-client-core/MapredCommands.md#6",
+    "grade": 0,
+    "reason": "The passage lists user commands for managing and querying MapReduce jobs, such as listing attempt IDs or dumping logs, but does not explain how to diagnose or fix failures specifically caused by a machine going down."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "doc:hadoop-common/filesystem/introduction.md#6",
+    "grade": 0,
+    "reason": "The passage discusses general networking assumptions and IOException behaviors in Hadoop FileSystem APIs rather than specific machine-down failure modes or fixes for MapReduce jobs."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "changelog:hadoop-common/release/2.1.0-beta/CHANGELOG.2.1.0-beta.md#2",
+    "grade": 0,
+    "reason": "The passage is a high-level changelog of various bug fixes and does not contain any information about diagnosing or fixing MapReduce job failures caused by a machine going down."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "config:core-default.xml#ipc.client.connect.max.retries.on.timeouts",
+    "grade": 1,
+    "reason": "The configuration setting relates to IPC client socket timeout retries, which is tangentially related to network communication issues but does not directly diagnose or fix a machine down failure in MapReduce."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "doc:hadoop-common/filesystem/introduction.md#9",
+    "grade": 0,
+    "reason": "The passage discusses general filesystem operation expectations and error-handling conventions rather than diagnosing or fixing a specific MapReduce job failure caused by a machine going down."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "changelog:hadoop-common/release/2.7.1/CHANGELOG.2.7.1.md#4",
+    "grade": 0,
+    "reason": "The passage only lists various unrelated bug fixes from a Hadoop changelog and does not provide any diagnosis, symptoms, or fixes for a machine down failure mode."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "changelog:hadoop-common/release/3.0.0-alpha1/CHANGELOG.3.0.0-alpha1.md#149",
+    "grade": 0,
+    "reason": "The passage is a generic list of changelog bug fixes for Hadoop 3.0.0-alpha1 and contains no information about diagnosing or fixing a machine down failure in MapReduce."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "doc:hadoop-aws/tools/hadoop-aws/troubleshooting_s3a.md#18",
+    "grade": 0,
+    "reason": "The passage discusses S3A RequestTimeout errors during file uploads, which is unrelated to a Hadoop machine down failure."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "changelog:hadoop-common/release/0.20.205.0/CHANGELOG.0.20.205.0.md#0",
+    "grade": 0,
+    "reason": "The passage lists general HDFS bug fixes from a historical changelog, which do not address diagnosing or fixing a MapReduce job failure caused by a downed machine."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "changelog:hadoop-common/release/3.0.0-beta1/CHANGELOG.3.0.0-beta1.md#4",
+    "grade": 0,
+    "reason": "The passage is a changelog listing various bug fixes in Hadoop 3.0.0-beta1, none of which address diagnosing or fixing a machine down failure in MapReduce."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "relnotes:hadoop-common/release/0.17.2/RELEASENOTES.0.17.2.md#2",
+    "grade": 0,
+    "reason": "The passage discusses resolving a spurious network IO exception in the DataNode log, which is unrelated to a Hadoop node completely going down."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "changelog:hadoop-common/release/0.3.0/CHANGELOG.0.3.0.md#2",
+    "grade": 0,
+    "reason": "The passage only lists a changelog with bug fixes from an early release and does not provide specific diagnostic steps, exception text, or direct fixes for a machine down failure mode in MapReduce."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "changelog:hadoop-common/release/3.1.4/CHANGELOG.3.1.4.md#16",
+    "grade": 0,
+    "reason": "The passage is just a changelog list of unrelated bug fixes and does not contain information about diagnosing or fixing a machine down failure."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "changelog:hadoop-common/release/2.8.0/CHANGELOG.2.8.0.md#147",
+    "grade": 1,
+    "reason": "The passage only lists a changelog entry for a bug fix where an MR job hangs when a NodeManager is unstable, without providing specific troubleshooting steps, exception details, or a fix for a completely down machine."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "changelog:hadoop-common/release/0.20.204.0/CHANGELOG.0.20.204.0.md#4",
+    "grade": 0,
+    "reason": "The passage only lists various unrelated MapReduce bug fixes from a Hadoop changelog and does not mention or help diagnose a 'machine down' failure mode."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "changelog:hadoop-common/release/2.10.0/CHANGELOG.2.10.0.md#6",
+    "grade": 0,
+    "reason": "The passage contains a changelog entry for a bug fix (MAPREDUCE-7028) related to task progress updates causing an NPE in the Application Master, which is unrelated to diagnosing or fixing a machine down failure."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "changelog:hadoop-common/release/2.1.1-beta/CHANGELOG.2.1.1-beta.md#9",
+    "grade": 0,
+    "reason": "The passage is a changelog listing unrelated bug fixes for Hadoop components and does not mention or help diagnose a machine down failure."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "changelog:hadoop-common/release/2.10.0/CHANGELOG.2.10.0.md#31",
+    "grade": 0,
+    "reason": "The passage is just a changelog list of bug fixes that do not mention machine down issues or their remediation in MapReduce."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "config:mapred-default.xml#yarn.app.mapreduce.client-am.ipc.max-retries-on-timeouts",
+    "grade": 0,
+    "reason": "The passage discusses configuration settings for handling socket timeouts and client retries when communicating with the Application Master or ResourceManager, which does not directly address how to diagnose or fix a complete machine down failure in Hadoop."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "changelog:hadoop-common/release/0.2.0/CHANGELOG.0.2.0.md#2",
+    "grade": 0,
+    "reason": "The passage is just a changelog list of old bug fixes and does not contain any specific diagnostic information, exception text, or troubleshooting steps for a machine down failure."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "changelog:hadoop-common/release/3.0.0-alpha1/CHANGELOG.3.0.0-alpha1.md#75",
+    "grade": 0,
+    "reason": "The passage is just a changelog list of bug fixes and contains no information about diagnosing or fixing a MapReduce job failure caused by a machine going down."
+   },
+   {
+    "cause": "Machine down",
+    "passage_id": "changelog:hadoop-common/release/2.8.0/CHANGELOG.2.8.0.md#137",
+    "grade": 0,
+    "reason": "The passage is just a changelog list of unrelated bug fixes for Hadoop 2.8.0 and contains no information about diagnosing or fixing a machine down failure in MapReduce."
+   },
+   {
+    "cause": "Network disconnection",
+    "passage_id": "changelog:hadoop-common/release/2.7.0/CHANGELOG.2.7.0.md#37",
+    "grade": 0,
+    "reason": "The passage only lists miscellaneous bug fixes from a Hadoop release changelog and contains no information regarding network disconnections affecting MapReduce jobs."
+   },
+   {
+    "cause": "Network disconnection",
+    "passage_id": "changelog:hadoop-common/release/2.9.0/CHANGELOG.2.9.0.md#40",
+    "grade": 0,
+    "reason": "The passage is just a changelog list of bug fixes and does not provide troubleshooting details, exception texts, or fixes for network disconnections affecting MapReduce jobs."
+   },
+   {
+    "cause": "Network disconnection",
+    "passage_id": "changelog:hadoop-common/release/0.17.2/CHANGELOG.0.17.2.md#1",
+    "grade": 0,
+    "reason": "The passage lists an old bug fix for spurious connection reset errors in DataNodes, but it is a changelog entry from 2008 and does not provide practical troubleshooting steps or diagnosis for a current network disconnection issue in MapReduce."
+   },
+   {
+    "cause": "Network disconnection",
+    "passage_id": "changelog:hadoop-common/release/0.20.203.0/CHANGELOG.0.20.203.0.md#1",
+    "grade": 0,
+    "reason": "The passage lists various bug fixes including a socket timeout issue, but does not provide details on diagnosing or fixing a general network disconnection causing a MapReduce job failure."
+   },
+   {
+    "cause": "Network disconnection",
+    "passage_id": "changelog:hadoop-common/release/2.7.3/CHANGELOG.2.7.3.md#2",
+    "grade": 0,
+    "reason": "The passage is a generic Hadoop changelog listing various bug fixes, none of which specifically address diagnosing or fixing MapReduce job failures caused by network disconnections."
+   },
+   {
+    "cause": "Network disconnection",
+    "passage_id": "relnotes:hadoop-common/release/0.17.2/RELEASENOTES.0.17.2.md#2",
+    "grade": 1,
+    "reason": "The passage discusses avoiding spurious 'Connection reset by peer' errors in the DataNode log related to DFS reads, which resembles a network disconnection symptom but does not diagnose or fix a MapReduce job failure caused by network disconnection."
+   },
+   {
+    "cause": "Network disconnection",
+    "passage_id": "doc:hadoop-common/Metrics.md#40",
+    "grade": 0,
+    "reason": "The passage lists HDFS Datanode metrics related to block reports and packet round-trip times, which do not address network disconnection errors or troubleshooting for MapReduce job failures."
+   },
+   {
+    "cause": "Network disconnection",
+    "passage_id": "doc:hadoop-aws/tools/hadoop-aws/troubleshooting_s3a.md#88",
+    "grade": 1,
+    "reason": "The passage discusses S3A retry policies and explicitly mentions that low-level networking exceptions like UnknownHostException and NoRouteToHostException are considered unrecoverable and bypassed by the S3A retry mechanism, providing useful background regarding network disconnections."
+   },
+   {
+    "cause": "Network disconnection",
+    "passage_id": "changelog:hadoop-common/release/0.23.5/CHANGELOG.0.23.5.md#8",
+    "grade": 0,
+    "reason": "The passage is just a changelog list of bug fixes and does not contain information about network disconnections or how to diagnose or fix them."
+   },
+   {
+    "cause": "Network disconnection",
+    "passage_id": "doc:hadoop-aws/tools/hadoop-aws/index.md#34",
+    "grade": 2,
+    "reason": "The passage lists network and DNS-related exceptions like UnknownHostException and NoRouteToHostException that are treated as unrecoverable by the S3A connector, providing direct relevance to diagnosing network disconnection issues."
+   }
+  ]
+ }
+}

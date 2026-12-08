@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Retrieval relevance labelling</title>
+<style>
+  :root { --bg:#fafaf9; --card:#fff; --ink:#1c1917; --muted:#78716c; --line:#e7e5e4; --acc:#2563eb; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.5 system-ui, sans-serif; background:var(--bg); color:var(--ink); }
+  header { position:sticky; top:0; background:var(--card); border-bottom:1px solid var(--line); padding:12px 20px; z-index:2; }
+  header h1 { font-size:17px; margin:0 0 4px; }
+  .bar { display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+  .prog { flex:1; min-width:160px; height:8px; background:var(--line); border-radius:4px; overflow:hidden; }
+  .prog > div { height:100%; background:var(--acc); width:0; }
+  button { font:inherit; border:1px solid var(--line); background:var(--card); border-radius:6px; padding:5px 12px; cursor:pointer; }
+  button.primary { background:var(--acc); color:#fff; border-color:var(--acc); }
+  details { margin:8px 0 0; color:var(--muted); font-size:14px; }
+  main { max-width:900px; margin:0 auto; padding:16px 20px 80px; }
+  .cause { margin:28px 0 8px; font-size:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:12px 14px; margin:10px 0; }
+  .card.focus { outline:2px solid var(--acc); }
+  .meta { color:var(--muted); font-size:13px; margin-bottom:6px; }
+  pre { white-space:pre-wrap; word-break:break-word; font:13px/1.45 ui-monospace, monospace; margin:0; max-height:260px; overflow:auto; }
+  .grades { margin-top:10px; display:flex; gap:8px; align-items:center; }
+  .grades button.on[data-g="0"] { background:#e7e5e4; }
+  .grades button.on[data-g="1"] { background:#fde68a; border-color:#d97706; }
+  .grades button.on[data-g="2"] { background:#bbf7d0; border-color:#16a34a; }
+  .tag { font-size:12px; color:var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Retrieval relevance labelling</h1>
+  <div class="bar">
+    <div class="prog"><div id="pg"></div></div>
+    <span id="count"></span>
+    <button id="next">Next unlabelled (n)</button>
+    <button class="primary" id="dl">Download judgments</button>
+  </div>
+  <details>
+    <summary>Guidelines and keys</summary>
+    <p>Question for every passage: <b>would this passage help an engineer diagnose or fix a Hadoop MapReduce job failure caused by the named cause?</b></p>
+    <p><b>2</b> directly relevant: explains this failure mode, its symptom (for example the exception text), or a setting or fix for it.<br>
+       <b>1</b> partly relevant: related mechanism or component, useful background, but would not by itself diagnose or fix it.<br>
+       <b>0</b> not relevant.</p>
+    <p>Judge the passage, not the cause name: a passage about a different failure is 0 even if it shares words.
+       The system that found each passage is hidden on purpose.</p>
+    <p>Keys: <b>0 / 1 / 2</b> grade the highlighted card, <b>j / k</b> move down / up, <b>n</b> next unlabelled.
+       Progress saves in this browser automatically.</p>
+  </details>
+</header>
+<main id="main"></main>
+<script>
+const POOL = __DATA__;
+const KEY = "retrieval-judgments-v1";
+const saved = JSON.parse(localStorage.getItem(KEY) || "{}");
+const items = POOL.items;
+const main = document.getElementById("main");
+let focus = 0;
+const k = it => it.cause + "|" + it.passage_id;
+let lastCause = null;
+items.forEach((it, i) => {
+  if (it.cause !== lastCause) {
+    const h = document.createElement("h2"); h.className = "cause";
+    h.textContent = "Cause: " + it.cause + " (" + items.filter(x => x.cause === it.cause).length + " passages)";
+    main.appendChild(h); lastCause = it.cause;
+  }
+  const c = document.createElement("div"); c.className = "card"; c.id = "c" + i;
+  const meta = document.createElement("div"); meta.className = "meta";
+  meta.textContent = it.title + (it.section ? " > " + it.section : "") + "   [" + it.passage_id + "]";
+  const pre = document.createElement("pre"); pre.textContent = it.text;
+  const g = document.createElement("div"); g.className = "grades";
+  const lab = document.createElement("span"); lab.className = "tag"; lab.textContent = "Relevant to " + it.cause + "?";
+  g.appendChild(lab);
+  [0, 1, 2].forEach(v => {
+    const b = document.createElement("button"); b.textContent = v; b.dataset.g = v;
+    b.onclick = () => { setGrade(i, v); };
+    g.appendChild(b);
+  });
+  c.append(meta, pre, g);
+  c.onclick = () => setFocus(i, false);
+  main.appendChild(c);
+});
+function paint(i) {
+  const v = saved[k(items[i])];
+  document.querySelectorAll("#c" + i + " .grades button").forEach(b => b.classList.toggle("on", String(v) === b.dataset.g));
+}
+function progress() {
+  const n = items.filter(it => saved[k(it)] !== undefined).length;
+  document.getElementById("count").textContent = n + " / " + items.length + " judged";
+  document.getElementById("pg").style.width = (100 * n / items.length) + "%";
+}
+function setGrade(i, v) {
+  saved[k(items[i])] = v; localStorage.setItem(KEY, JSON.stringify(saved));
+  paint(i); progress();
+  if (i + 1 < items.length) setFocus(i + 1, true);
+}
+function setFocus(i, scroll) {
+  document.getElementById("c" + focus)?.classList.remove("focus");
+  focus = i; const el = document.getElementById("c" + i); el.classList.add("focus");
+  if (scroll) el.scrollIntoView({ block: "center", behavior: "smooth" });
+}
+function nextUnlabelled() {
+  const j = items.findIndex(it => saved[k(it)] === undefined);
+  if (j >= 0) setFocus(j, true);
+}
+document.getElementById("next").onclick = nextUnlabelled;
+document.getElementById("dl").onclick = () => {
+  const out = { pool_seed: POOL.seed, judged_at: new Date().toISOString(),
+    judgments: items.filter(it => saved[k(it)] !== undefined).map(it => ({ cause: it.cause, passage_id: it.passage_id, grade: saved[k(it)] })) };
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(out, null, 1)], { type: "application/json" }));
+  a.download = "retrieval_judgments.json"; a.click();
+};
+document.addEventListener("keydown", e => {
+  if (["0", "1", "2"].includes(e.key)) setGrade(focus, Number(e.key));
+  else if (e.key === "j" && focus + 1 < items.length) setFocus(focus + 1, true);
+  else if (e.key === "k" && focus > 0) setFocus(focus - 1, true);
+  else if (e.key === "n") nextUnlabelled();
+});
+items.forEach((_, i) => paint(i)); progress(); setFocus(0, false);
+</script>
+</body>
+</html>

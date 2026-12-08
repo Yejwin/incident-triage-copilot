@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Install dependencies (CPU-only torch)
+        run: pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+      - name: Fast tests (no live LLM, no dataset download, no model download)
+        run: python -m pytest -q -m "not slow"
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the replay-only demo image
+        run: docker build -t triage-demo .
+      - name: Smoke test the UI and the API
+        run: |
+          docker run -d --name ui -p 7860:7860 triage-demo
+          docker run -d --name api -p 8000:8000 triage-demo uvicorn src.api.app:app --host 0.0.0.0 --port 8000
+          for i in $(seq 1 30); do curl -sf http://localhost:7860/_stcore/health && curl -sf http://localhost:8000/health && break; sleep 2; done
+          curl -sf http://localhost:8000/health
+          curl -sf http://localhost:7860/_stcore/health
+          sid=$(curl -sf http://localhost:8000/samples | python3 -c "import json,sys; print(json.load(sys.stdin)['samples'][0]['session_id'])")
+          curl -sf -X POST http://localhost:8000/triage -H 'content-type: application/json' \
+               -d "{\"session_id\": \"$sid\", \"provider\": \"local\"}" \
+            | python3 -c "import json,sys; r=json.load(sys.stdin); assert r['mode']=='replayed', r['mode']; print('replay ok')"

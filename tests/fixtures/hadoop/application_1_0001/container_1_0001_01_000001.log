@@ -1,0 +1,5 @@
+2015-10-17 21:47:48,288 INFO [main] org.apache.Foo: Started job 5
+2015-10-17 21:47:49,000 WARN [main] org.apache.Bar: Retrying connect to server: msra-sa-41/10.190.173.170:9000. Already tried 3 time(s)
+java.net.ConnectException: Connection refused
+	at org.apache.X.y(X.java:12)
+2015-10-17 21:47:50,000 INFO [main] org.apache.Foo: Started job 7

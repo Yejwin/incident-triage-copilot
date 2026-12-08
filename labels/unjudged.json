@@ -1,0 +1,234 @@
+[
+ {
+  "cause": "Machine down",
+  "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#45",
+  "title": "ResourceManager REST API's.",
+  "section": "ResourceManager REST API's. > Cluster Scheduler API > Elements of the lastRunDetail object in health: > Response Examples",
+  "text": "          \"numPendingApplications\" : 0,\n          \"numContainers\" : 0,\n          \"maxApplications\" : 5000,\n          \"maxApplicationsPerUser\" : 5000,\n          \"userLimit\" : 100,\n          \"users\" : { },\n          \"userLimitFactor\" : 1,\n          \"configuredMaxAMResourceLimit\" : 0.1,\n          \"AMResourceLimit\" : {\n            \"memory\" : 4096,\n            \"vCores\" : 1,\n            \"resourceInformations\" : {\n              \"resourceInformation\" : [ {\n                \"attributes\" : { },\n                \"maximumAllocation\" : 9223372036854775807,\n                \"minimumAllocation\" : 0,\n                \"name\" : \"memory-mb\",\n                \"resourceType\" : \"COUNTABLE\",\n                \"units\" : \"Mi\",\n                \"value\" : 4096\n              }, {\n                \"attributes\" : { },\n                \"maximumAllocation\" : 9223372036854775807,\n                \"minimumAllocation\" : 0,\n                \"name\" : \"vcores\",\n                \"resourceType\" : \"COUNTABLE\",\n                \"units\" : \"\",\n                \"value\" : 1\n              } ]\n            }\n          },\n          \"usedAMResource\" : {\n            \"memory\" : 0,\n            \"vCores\" : 0,\n            \"resourceInformations\" : {\n              \"resourceInformation\" : [ {\n                \"attributes\" : { },\n                \"maximumAllocation\" : 9223372036854775807,\n                \"minimumAllocation\" : 0,\n                \"name\" : \"memory-mb\",\n                \"resourceType\" : \"COUNTABLE\",\n                \"units\" : \"Mi\",",
+  "source_path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-site/src/site/markdown/ResourceManagerRest.md"
+ },
+ {
+  "cause": "Machine down",
+  "passage_id": "doc:hadoop-common/filesystem/multipartuploader.md#7",
+  "title": "interface `org.apache.hadoop.fs.MultipartUploader`",
+  "section": "Serialization Compatibility > State Changing Operations > `CompletableFuture<UploadHandle> startUpload(Path)` > Preconditions",
+  "text": "```python\nif path == \"/\" : raise IOException\n\nif exists(FS, path) and not isFile(FS, path) raise PathIsDirectoryException, IOException\n```\n\nIf a filesystem does not support concurrent uploads to a destination,\nthen the following precondition is added:\n\n```python\nif path in values(FS.Uploads) raise PathExistsException, IOException\n```",
+  "source_path": "hadoop-common-project/hadoop-common/src/site/markdown/filesystem/multipartuploader.md"
+ },
+ {
+  "cause": "Machine down",
+  "passage_id": "config:mapred-default.xml#yarn.app.mapreduce.client-am.ipc.max-retries-on-timeouts",
+  "title": "Hadoop default configuration (mapred-default.xml)",
+  "section": "yarn.app.mapreduce.client-am.ipc.max-retries-on-timeouts",
+  "text": "yarn.app.mapreduce.client-am.ipc.max-retries-on-timeouts (default: 3)\nThe number of client retries on socket timeouts to the AM - before reconnecting to the RM to fetch Application Status. In other words, it is the ipc.client.connect.max.retries.on.timeouts to be used during reconnecting to the RM and fetching Application Status.",
+  "source_path": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-core/src/main/resources/mapred-default.xml"
+ },
+ {
+  "cause": "Machine down",
+  "passage_id": "doc:hadoop-yarn-site/ResourceManagerRest.md#41",
+  "title": "ResourceManager REST API's.",
+  "section": "ResourceManager REST API's. > Cluster Scheduler API > Elements of the lastRunDetail object in health: > Response Examples",
+  "text": "                \"memory\" : 0,\n                \"vCores\" : 0,\n                \"resourceInformations\" : {\n                  \"resourceInformation\" : [ {\n                    \"attributes\" : { },\n                    \"maximumAllocation\" : 9223372036854775807,\n                    \"minimumAllocation\" : 0,\n                    \"name\" : \"memory-mb\",\n                    \"resourceType\" : \"COUNTABLE\",\n                    \"units\" : \"Mi\",\n                    \"value\" : 0\n                  }, {\n                    \"attributes\" : { },\n                    \"maximumAllocation\" : 9223372036854775807,\n                    \"minimumAllocation\" : 0,\n                    \"name\" : \"vcores\",\n                    \"resourceType\" : \"COUNTABLE\",\n                    \"units\" : \"\",\n                    \"value\" : 0\n                  } ]\n                }\n              },\n              \"amLimit\" : {\n                \"memory\" : 4096,\n                \"vCores\" : 1,\n                \"resourceInformations\" : {\n                  \"resourceInformation\" : [ {\n                    \"attributes\" : { },\n                    \"maximumAllocation\" : 9223372036854775807,\n                    \"minimumAllocation\" : 0,\n                    \"name\" : \"memory-mb\",\n                    \"resourceType\" : \"COUNTABLE\",\n                    \"units\" : \"Mi\",\n                    \"value\" : 4096\n                  }, {\n                    \"attributes\" : { },\n                    \"maximumAllocation\" : 9223372036854775807,",
+  "source_path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-site/src/site/markdown/ResourceManagerRest.md"
+ },
+ {
+  "cause": "Machine down",
+  "passage_id": "config:hdfs-default.xml#dfs.namenode.checkpoint.check.quiet-multiplier",
+  "title": "Hadoop default configuration (hdfs-default.xml)",
+  "section": "dfs.namenode.checkpoint.check.quiet-multiplier",
+  "text": "dfs.namenode.checkpoint.check.quiet-multiplier (default: 1.5)\nUsed to calculate the amount of time between retries when in the 'quiet' period for creating checkpoints (active namenode already has an up-to-date image from another checkpointer), so we wait a multiplier of the dfs.namenode.checkpoint.check.period before retrying the checkpoint because another node likely is already managing the checkpoints, allowing us to save bandwidth to transfer checkpoints that don't need to be used.",
+  "source_path": "hadoop-hdfs-project/hadoop-hdfs/src/main/resources/hdfs-default.xml"
+ },
+ {
+  "cause": "Machine down",
+  "passage_id": "config:hdfs-default.xml#dfs.http.client.retry.max.attempts",
+  "title": "Hadoop default configuration (hdfs-default.xml)",
+  "section": "dfs.http.client.retry.max.attempts",
+  "text": "dfs.http.client.retry.max.attempts (default: 10)\nSpecify the max number of retry attempts for WebHDFS client, if the difference between retried attempts and failovered attempts is larger than the max number of retry attempts, there will be no more retries.",
+  "source_path": "hadoop-hdfs-project/hadoop-hdfs/src/main/resources/hdfs-default.xml"
+ },
+ {
+  "cause": "Machine down",
+  "passage_id": "config:mapred-default.xml#mapreduce.job.end-notification.max.retry.interval",
+  "title": "Hadoop default configuration (mapred-default.xml)",
+  "section": "mapreduce.job.end-notification.max.retry.interval",
+  "text": "mapreduce.job.end-notification.max.retry.interval (default: 5000)\nThe maximum amount of time (in milliseconds) to wait before retrying job end notification. Cluster administrators can set this to limit how long the Application Master waits before exiting. Must be marked as final to prevent users from overriding this.",
+  "source_path": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-core/src/main/resources/mapred-default.xml"
+ },
+ {
+  "cause": "Machine down",
+  "passage_id": "changelog:hadoop-common/release/0.20.205.0/CHANGELOG.0.20.205.0.md#0",
+  "title": "Apache Hadoop changelog, Release 0.20.205.0 - 2011-10-06",
+  "section": "Bug fixes",
+  "text": "HDFS-606 (Major) [namenode]: ConcurrentModificationException in invalidateCorruptReplicas()\nHDFS-724 (Blocker) [datanode, hdfs-client]: Pipeline close hangs if one of the datanode is not responsive.\nHADOOP-6722 (Major) [util]: NetUtils.connect should check that it hasn't connected a socket to itself\nHDFS-142 (Blocker): In 0.20, move blocks being written into a blocksBeingWritten directory\nHDFS-1141 (Blocker) [namenode]: completeFile does not check lease ownership\nHDFS-1207 (Major) [namenode]: 0.20-append: stallReplicationWork should be volatile\nHDFS-1204 (Major): 0.20: Lease expiration should recover single files, not entire lease holder\nHDFS-1118 (Major): DFSOutputStream socket leak when cannot connect to DataNode",
+  "source_path": "hadoop-common-project/hadoop-common/src/site/markdown/release/0.20.205.0/CHANGELOG.0.20.205.0.md"
+ },
+ {
+  "cause": "Machine down",
+  "passage_id": "config:mapred-default.xml#mapreduce.job.reduce.slowstart.completedmaps",
+  "title": "Hadoop default configuration (mapred-default.xml)",
+  "section": "mapreduce.job.reduce.slowstart.completedmaps",
+  "text": "mapreduce.job.reduce.slowstart.completedmaps (default: 0.05)\nFraction of the number of maps in the job which should be complete before reduces are scheduled for the job.",
+  "source_path": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-core/src/main/resources/mapred-default.xml"
+ },
+ {
+  "cause": "Machine down",
+  "passage_id": "config:yarn-default.xml#yarn.client.failover-sleep-max-ms",
+  "title": "Hadoop default configuration (yarn-default.xml)",
+  "section": "yarn.client.failover-sleep-max-ms",
+  "text": "yarn.client.failover-sleep-max-ms (default: empty)\nWhen HA is enabled, the maximum sleep time (in milliseconds) between failovers. When set, this overrides the yarn.resourcemanager.connect.* settings. When not set, yarn.resourcemanager.connect.retry-interval.ms is used instead.",
+  "source_path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-common/src/main/resources/yarn-default.xml"
+ },
+ {
+  "cause": "Machine down",
+  "passage_id": "config:core-default.xml#ipc.client.connect.max.retries.on.timeouts",
+  "title": "Hadoop default configuration (core-default.xml)",
+  "section": "ipc.client.connect.max.retries.on.timeouts",
+  "text": "ipc.client.connect.max.retries.on.timeouts (default: 45)\nIndicates the number of retries a client will make on socket timeout to establish a server connection.",
+  "source_path": "hadoop-common-project/hadoop-common/src/main/resources/core-default.xml"
+ },
+ {
+  "cause": "Machine down",
+  "passage_id": "config:core-default.xml#ipc.client.connect.max.retries",
+  "title": "Hadoop default configuration (core-default.xml)",
+  "section": "ipc.client.connect.max.retries",
+  "text": "ipc.client.connect.max.retries (default: 10)\nIndicates the number of retries a client will make to establish a server connection.",
+  "source_path": "hadoop-common-project/hadoop-common/src/main/resources/core-default.xml"
+ },
+ {
+  "cause": "Machine down",
+  "passage_id": "changelog:hadoop-common/release/2.6.1/CHANGELOG.2.6.1.md#10",
+  "title": "Apache Hadoop changelog, Release 2.6.1 - 2015-09-23",
+  "section": "Bug fixes",
+  "text": "MAPREDUCE-6303 (Blocker): Read timeout when retrying a fetch error can be fatal to a reducer\nHDFS-7999 (Major): FsDatasetImpl#createTemporary sometimes holds the FSDatasetImpl lock for a very long time\nHDFS-8072 (Major) [datanode]: Reserved RBW space is not released if client terminates while writing block\nHDFS-8046 (Major): Allow better control of getContentSummary\nYARN-2890 (Major): MiniYarnCluster should turn on timeline service if configured to do so\nYARN-3055 (Blocker) [security]: The token is not renewed properly if it's shared by jobs (oozie) in DelegationTokenRenewer\nHDFS-8127 (Blocker) [ha]: NameNode Failover during HA upgrade can cause DataNode to finalize upgrade\nMAPREDUCE-6300 (Minor): Task list sort by task id broken",
+  "source_path": "hadoop-common-project/hadoop-common/src/site/markdown/release/2.6.1/CHANGELOG.2.6.1.md"
+ },
+ {
+  "cause": "Machine down",
+  "passage_id": "config:hdfs-default.xml#dfs.http.client.retry.policy.spec",
+  "title": "Hadoop default configuration (hdfs-default.xml)",
+  "section": "dfs.http.client.retry.policy.spec",
+  "text": "dfs.http.client.retry.policy.spec (default: 10000,6,60000,10)\nSpecify a policy of multiple linear random retry for WebHDFS client, e.g. given pairs of sleep time and number of retries (t0, n0), (t1, n1), ..., the first n0 retries sleep t0 milliseconds on average, the following n1 retries sleep t1 milliseconds on average, and so on.",
+  "source_path": "hadoop-hdfs-project/hadoop-hdfs/src/main/resources/hdfs-default.xml"
+ },
+ {
+  "cause": "Machine down",
+  "passage_id": "config:mapred-default.xml#yarn.app.mapreduce.client-am.ipc.max-retries",
+  "title": "Hadoop default configuration (mapred-default.xml)",
+  "section": "yarn.app.mapreduce.client-am.ipc.max-retries",
+  "text": "yarn.app.mapreduce.client-am.ipc.max-retries (default: 3)\nThe number of client retries to the AM - before reconnecting to the RM to fetch Application Status. In other words, it is the ipc.client.connect.max.retries to be used during reconnecting to the RM and fetching Application Status.",
+  "source_path": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-core/src/main/resources/mapred-default.xml"
+ },
+ {
+  "cause": "Machine down",
+  "passage_id": "config:mapred-default.xml#mapreduce.job.reducer.unconditional-preempt.delay.sec",
+  "title": "Hadoop default configuration (mapred-default.xml)",
+  "section": "mapreduce.job.reducer.unconditional-preempt.delay.sec",
+  "text": "mapreduce.job.reducer.unconditional-preempt.delay.sec (default: 300)\nThe threshold (in seconds) after which an unsatisfied mapper request triggers a forced reducer preemption irrespective of the anticipated headroom. By default, it is set to 5 mins. Setting it to 0 leads to immediate reducer preemption. Setting to -1 disables this preemption altogether.",
+  "source_path": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-core/src/main/resources/mapred-default.xml"
+ },
+ {
+  "cause": "Machine down",
+  "passage_id": "config:core-default.xml#ipc.client.connect.retry.interval",
+  "title": "Hadoop default configuration (core-default.xml)",
+  "section": "ipc.client.connect.retry.interval",
+  "text": "ipc.client.connect.retry.interval (default: 1000)\nIndicates the number of milliseconds a client will wait for before retrying to establish a server connection.",
+  "source_path": "hadoop-common-project/hadoop-common/src/main/resources/core-default.xml"
+ },
+ {
+  "cause": "Machine down",
+  "passage_id": "config:hdfs-default.xml#dfs.client.retry.policy.spec",
+  "title": "Hadoop default configuration (hdfs-default.xml)",
+  "section": "dfs.client.retry.policy.spec",
+  "text": "dfs.client.retry.policy.spec (default: 10000,6,60000,10)\nSpecify a policy of multiple linear random retry for the DFS client, e.g. given pairs of sleep time and number of retries (t0, n0), (t1, n1), ..., the first n0 retries sleep t0 milliseconds on average, the following n1 retries sleep t1 milliseconds on average, and so on.",
+  "source_path": "hadoop-hdfs-project/hadoop-hdfs/src/main/resources/hdfs-default.xml"
+ },
+ {
+  "cause": "Machine down",
+  "passage_id": "config:core-default.xml#ha.health-monitor.connect-retry-interval.ms",
+  "title": "Hadoop default configuration (core-default.xml)",
+  "section": "ha.health-monitor.connect-retry-interval.ms",
+  "text": "ha.health-monitor.connect-retry-interval.ms (default: 1000)\nHow often to retry connecting to the service.",
+  "source_path": "hadoop-common-project/hadoop-common/src/main/resources/core-default.xml"
+ },
+ {
+  "cause": "Machine down",
+  "passage_id": "doc:hadoop-hdfs/HdfsPermissionsGuide.md#11",
+  "title": "HDFS Permissions Guide",
+  "section": "HDFS Permissions Guide > Changes to the File System API",
+  "text": "All methods that use a path parameter will throw `AccessControlException` if permission checking fails.\n\nNew methods:\n\n* `public FSDataOutputStream create(Path f, FsPermission permission, boolean overwrite, int bufferSize, short replication, long\n  blockSize, Progressable progress) throws IOException;`\n* `public boolean mkdirs(Path f, FsPermission permission) throws IOException;`\n* `public void setPermission(Path p, FsPermission permission) throws IOException;`\n* `public void setOwner(Path p, String username, String groupname) throws IOException;`\n* `public FileStatus getFileStatus(Path f) throws IOException;`will additionally return the user, group and mode associated with the path.\n\nThe mode of a new file or directory is restricted by the umask set as a configuration parameter. When the existing `create(path, \u2026)` method (without the permission parameter) is used, the mode of the new file is `0666 & ^umask`. When the new `create(path, permission, \u2026)` method (with the permission parameter P) is used, the mode of the new file is `P & ^umask & 0666`. When a new directory is created with the existing `mkdirs(path)` method (without the permission parameter), the mode of the new directory is `0777 & ^umask`. When the new `mkdirs(path, permission)` method (with the permission parameter P) is used, the mode of new directory is `P & ^umask & 0777`.",
+  "source_path": "hadoop-hdfs-project/hadoop-hdfs/src/site/markdown/HdfsPermissionsGuide.md"
+ },
+ {
+  "cause": "Network disconnection",
+  "passage_id": "doc:hadoop-common/filesystem/fsdataoutputstreambuilder.md#10",
+  "title": "class `org.apache.hadoop.fs.FSDataOutputStreamBuilder`",
+  "section": "class `org.apache.hadoop.fs.FSDataOutputStreamBuilder` > HDFS-specific parameters. > `FSDataOutputStreamBuilder noLocalWrite()`",
+  "text": "class `org.apache.hadoop.fs.FSDataOutputStreamBuilder` > HDFS-specific parameters. > `FSDataOutputStreamBuilder newBlock()`: Append data to a new block instead of the end of the last partial block.\n\nAdvise that a block replica NOT be written to the local DataNode.",
+  "source_path": "hadoop-common-project/hadoop-common/src/site/markdown/filesystem/fsdataoutputstreambuilder.md"
+ },
+ {
+  "cause": "Network disconnection",
+  "passage_id": "changelog:hadoop-common/release/2.7.0/CHANGELOG.2.7.0.md#35",
+  "title": "Apache Hadoop changelog, Release 2.7.0 - 2015-04-20",
+  "section": "Bug fixes",
+  "text": "HADOOP-11526 (Major) [io, native]: Memory leak in Bzip2Compressor and Bzip2Decompressor\nHDFS-7741 (Minor): Remove unnecessary synchronized in FSDataInputStream and HdfsDataInputStream\nYARN-3089 (Blocker): LinuxContainerExecutor does not handle file arguments to deleteAsUser\nYARN-3143 (Major) [webapp]: RM Apps REST API can return NPE or entries missing id and other fields\nYARN-2990 (Major) [fairscheduler]: FairScheduler's delay-scheduling always waits for node-local and rack-local delays, even for off-rack-only requests\nHDFS-7647 (Major): DatanodeManager.sortLocatedBlocks sorts DatanodeInfos but not StorageIDs\nYARN-3094 (Major) [resourcemanager]: reset timer for liveness monitors after RM recovery\nYARN-3155 (Minor): Refactor the exception handling code for TimelineClientImpl's retryOn method",
+  "source_path": "hadoop-common-project/hadoop-common/src/site/markdown/release/2.7.0/CHANGELOG.2.7.0.md"
+ },
+ {
+  "cause": "Network disconnection",
+  "passage_id": "config:yarn-default.xml#yarn.resourcemanager.history-writer.multi-threaded-dispatcher.pool-size",
+  "title": "Hadoop default configuration (yarn-default.xml)",
+  "section": "yarn.resourcemanager.history-writer.multi-threaded-dispatcher.pool-size",
+  "text": "yarn.resourcemanager.history-writer.multi-threaded-dispatcher.pool-size (default: 10)\nThread pool size for RMApplicationHistoryWriter.",
+  "source_path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-common/src/main/resources/yarn-default.xml"
+ },
+ {
+  "cause": "Network disconnection",
+  "passage_id": "doc:hadoop-hdfs/WebHDFS.md#100",
+  "title": "WebHDFS REST API",
+  "section": "WebHDFS REST API > Error Responses > HTTP Response Codes > Security Exception",
+  "text": "HTTP/1.1 401 Unauthorized\n    Content-Type: application/json\n    Transfer-Encoding: chunked\n\n{\n      \"RemoteException\":\n      {\n        \"exception\"    : \"SecurityException\",\n        \"javaClassName\": \"java.lang.SecurityException\",\n        \"message\"      : \"Failed to obtain user group information: ...\"\n      }\n    }",
+  "source_path": "hadoop-hdfs-project/hadoop-hdfs/src/site/markdown/WebHDFS.md"
+ },
+ {
+  "cause": "Disk full",
+  "passage_id": "config:mapred-default.xml#mapreduce.reduce.shuffle.connect.timeout",
+  "title": "Hadoop default configuration (mapred-default.xml)",
+  "section": "mapreduce.reduce.shuffle.connect.timeout",
+  "text": "mapreduce.reduce.shuffle.connect.timeout (default: 180000)\nExpert: The maximum amount of time (in milli seconds) reduce task spends in trying to connect to a remote node for getting map output.",
+  "source_path": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-core/src/main/resources/mapred-default.xml"
+ },
+ {
+  "cause": "Disk full",
+  "passage_id": "config:mapred-default.xml#mapreduce.task.spill.files.count.limit",
+  "title": "Hadoop default configuration (mapred-default.xml)",
+  "section": "mapreduce.task.spill.files.count.limit",
+  "text": "mapreduce.task.spill.files.count.limit (default: -1)\nNumber of spill files that can be created by a MapTask. After breaching this, task will fail. Default value for this config is -1 which indicates that there is no limit on number of spill files being created",
+  "source_path": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-core/src/main/resources/mapred-default.xml"
+ },
+ {
+  "cause": "Disk full",
+  "passage_id": "config:mapred-default.xml#mapreduce.job.reduce.shuffle.consumer.plugin.class",
+  "title": "Hadoop default configuration (mapred-default.xml)",
+  "section": "mapreduce.job.reduce.shuffle.consumer.plugin.class",
+  "text": "mapreduce.job.reduce.shuffle.consumer.plugin.class (default: org.apache.hadoop.mapreduce.task.reduce.Shuffle)\nName of the class whose instance will be used to send shuffle requests by reducetasks of this job. The class must be an instance of org.apache.hadoop.mapred.ShuffleConsumerPlugin.",
+  "source_path": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-core/src/main/resources/mapred-default.xml"
+ },
+ {
+  "cause": "Disk full",
+  "passage_id": "config:mapred-default.xml#mapreduce.job.reduce.slowstart.completedmaps",
+  "title": "Hadoop default configuration (mapred-default.xml)",
+  "section": "mapreduce.job.reduce.slowstart.completedmaps",
+  "text": "mapreduce.job.reduce.slowstart.completedmaps (default: 0.05)\nFraction of the number of maps in the job which should be complete before reduces are scheduled for the job.",
+  "source_path": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-core/src/main/resources/mapred-default.xml"
+ },
+ {
+  "cause": "Disk full",
+  "passage_id": "doc:hadoop-mapreduce-client-core/MapredAppMasterRest.md#72",
+  "title": "MapReduce Application Master REST API's.",
+  "section": "MapReduce Application Master REST API's. > Task Attempt API > Elements of the *taskAttempt* object",
+  "text": "| Item | Data Type | Description |\n|:---- |:---- |:---- |\n| shuffleFinishTime | long | The time at which shuffle finished (in ms since epoch) |\n| mergeFinishTime | long | The time at which merge finished (in ms since epoch) |\n| elapsedShuffleTime | long | The time it took for the shuffle phase to complete (time in ms between reduce task start and shuffle finish) |\n| elapsedMergeTime | long | The time it took for the merge phase to complete (time in ms between the shuffle finish and merge finish) |\n| elapsedReduceTime | long | The time it took for the reduce phase to complete (time in ms between merge finish to end of reduce task) |",
+  "source_path": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-core/src/site/markdown/MapredAppMasterRest.md"
+ }
+]

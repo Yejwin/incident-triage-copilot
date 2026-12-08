@@ -1,0 +1,15 @@
+# secrets
+.env
+# data and models (fetched by scripts)
+data/raw/
+data/processed/
+*.zip
+*.npz
+models/
+# LLM cache can hold large files; demo replays are committed separately under demo_cache/
+.cache/
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/

@@ -1,0 +1,4 @@
+# Replay-only demo (Streamlit Community Cloud reads this file because it sits next to the entrypoint).
+# No torch/faiss/LLM: the demo serves stored runs from demo_cache/.
+streamlit==1.68.0
+PyYAML==6.0.4

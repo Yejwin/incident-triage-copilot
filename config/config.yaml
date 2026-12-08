@@ -1,0 +1,40 @@
+seed: 42
+
+paths:
+  raw: data/raw
+  processed: data/processed
+
+datasets:
+  hadoop:
+    root: data/raw/hadoop
+    labels: data/raw/hadoop/abnormal_label.txt
+    # Stratified by label, split by job (application). Dev is for tuning; test is touched once at the end.
+    dev_fraction: 0.36
+  hdfs_v1:
+    log: data/raw/hdfs_v1/HDFS.log
+    labels: data/raw/hdfs_v1/preprocessed/anomaly_label.csv
+    # Stratified by label, split by block. Used for detection only.
+    dev_fraction: 0.2
+
+drain:
+  sim_th: 0.4
+  depth: 4
+  max_children: 100
+
+llm:
+  # All calls are cached on disk (key = sha256 of provider, model, prompt, schema, params). .cache/ is gitignored.
+  cache_dir: .cache/llm
+  providers:
+    local:
+      provider: ollama
+      model: qwen3:4b
+      ollama_url: http://127.0.0.1:11434
+      # qwen3:4b at num_ctx 10240 fits 100% on a 6 GB GPU; 12288 spilled 12% to CPU and timed out (2026-12-07).
+      # Thinking mode is off for the agent: it used the whole output budget before answering.
+      timeout_s: 900
+      max_retries: 1
+    hosted:
+      provider: gemini
+      model: gemini-3.5-flash-lite  # 2.5-flash is closed to new keys; 3.5-flash and 3.7-flash timed out on 2026-12-07
+      # Free-tier per-minute limits are low; space calls out and honour 429 retryDelay.
+      min_interval_s: 7.0
